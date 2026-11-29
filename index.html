@@ -3,107 +3,145 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NAcademy · Clases particulares en Bonares</title>
-  <meta name="description" content="NAcademy: clases particulares para todos los niveles. Precios asequibles y grupos reducidos. En ESO damos todas las asignaturas; en Bachillerato, Matemáticas, Física e Inglés.">
-  <meta property="og:title" content="NAcademy · Clases particulares">
-  <meta property="og:description" content="Precios asequibles y grupos reducidos. Clases particulares para todos los niveles.">
+  <title>NAcademy</title>
+  <meta name="description" content="NAcademy: apuntes, formularios y ejercicios de estudio organizados por curso y asignatura.">
+  <meta property="og:title" content="NAcademy">
+  <meta property="og:description" content="Apuntes, formularios y ejercicios de estudio organizados por curso y asignatura.">
   <meta property="og:url" content="https://nacademy.me/">
   <meta property="og:image" content="https://nacademy.me/images/logo-nacademy.png">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#1b2a4a">
   <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=f0cc6946">
 </head>
 <body>
-
 <header class="top">
   <div class="wrap top-inner">
     <a href="index.html" class="brand">
-      <img src="images/logo-n.png" alt="N" width="34" height="34">
+      <img src="images/logo-n.png" alt="N" width="32" height="32">
       <span>Academy</span>
     </a>
-    <nav>
-      <a href="index.html#clases">Clases</a>
-      <a href="sobre-mi.html">Sobre mí</a>
-      <a href="contacto.html">Contacto</a>
-    </nav>
+    <span class="header-tag">Apuntes</span>
   </div>
 </header>
-
-<main>
-
-  <section class="hero wrap">
-    <img class="hero-logo" src="images/logo-nacademy.png" alt="NAcademy, apoyo escolar" width="1000" height="379">
-    <h1>Clases particulares para todos los niveles</h1>
-    <p>Especializado en asignaturas de ciencias e inglés. Grupos reducidos.</p>
-    <p class="precio">Precios asequibles</p>
-    <p class="botones">
-      <a class="btn" href="https://wa.me/34614556581?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20las%20clases%20de%20NAcademy">Escríbenos por WhatsApp</a>
-      <a class="btn btn-sec" href="tel:+34614556581">Llamar</a>
-    </p>
+<main class="wrap">
+  <section class="hero">
+    <img class="hero-logo" src="images/logo-nacademy.png" alt="NAcademy" width="1000" height="379">
+    <p class="hero-desc">Elige tu curso y asignatura para acceder a los apuntes, formularios y ejercicios.</p>
   </section>
 
-  <section id="clases" class="wrap">
-    <h2>Clases</h2>
+  <div class="search-box">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input class="search-input" id="searchInput" type="search" placeholder="Buscar curso, asignatura o tema…" autocomplete="off" aria-label="Buscar curso, asignatura o tema">
+    <button class="search-clear" id="searchClear" type="button" aria-label="Limpiar búsqueda">×</button>
+  </div>
 
-    <div class="cols">
-      <div class="col destacada">
-        <h3>Ciencias e Inglés</h3>
-        <p class="sub">ESO y Bachillerato</p>
-        <ul>
-          <li>Matemáticas</li>
-          <li>Física</li>
-          <li>Inglés: gramática, comprensión y exámenes</li>
-        </ul>
-      </div>
+  <div id="browseView">
+    <div class="chips" role="group" aria-label="Filtrar por curso"><button class="chip active" type="button" data-course="all">Todos</button><button class="chip" type="button" data-course="1-bachillerato">1º Bachillerato</button><button class="chip" type="button" data-course="2-bachillerato">2º Bachillerato</button><button class="chip" type="button" data-course="fp-adm-y-finanzas">FP · Adm. y Finanzas</button></div>
+    <section class="course-group" data-course="1-bachillerato"><div class="section-label">1º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/ingles-1-bach/index.html" style="--accent: #1b2a4a;"><span class="subject-meta"><span class="subject-name">Inglés</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="2-bachillerato"><div class="section-label">2º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/fisica-2-bach/index.html" style="--accent: #2b8f96;"><span class="subject-meta"><span class="subject-name">Física</span><span class="subject-count">3 temas</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="fp-adm-y-finanzas"><div class="section-label">FP · Adm. y Finanzas</div><div class="subject-grid"><a class="subject-card" href="apuntes/gestion-financiera/index.html" style="--accent: #2f6f9f;"><span class="subject-meta"><span class="subject-name">Gestión Financiera</span><span class="subject-count">2 temas</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section>
+  </div>
 
-      <div class="col">
-        <h3>Todas las asignaturas de ESO</h3>
-        <p class="sub">Te ayudamos en cualquiera</p>
-        <ul>
-          <li>Lengua y Literatura</li>
-          <li>Geografía e Historia</li>
-          <li>Biología</li>
-          <li>Química</li>
-          <li>Tecnología</li>
-          <li>Dibujo Técnico</li>
-        </ul>
-      </div>
-    </div>
-
-    <p class="nota">¿Buscas otra asignatura? Pregúntanos sin compromiso.</p>
-  </section>
-
-  <section id="como" class="wrap">
-    <h2>Cómo trabajamos</h2>
-    <ul class="lista">
-      <li><strong>Grupos pequeños.</strong> Pocos alumnos por grupo, para que nadie se quede atrás con dudas.</li>
-      <li><strong>Lo que dan en el instituto.</strong> Seguimos el temario de clase día a día y preparamos cada examen con tiempo.</li>
-      <li><strong>Aprender a estudiar.</strong> Enseñamos a organizarse, hacer esquemas y estudiar para entender, no solo para memorizar.</li>
-      <li><strong>Buen ambiente, pero se trabaja.</strong> Un sitio tranquilo donde preguntar sin vergüenza, y donde se viene a estudiar.</li>
-      <li><strong>Familias informadas.</strong> Os contamos cómo avanza cada alumno para que podáis seguir su progreso.</li>
-      <li><strong>Precios asequibles.</strong> Pregúntanos y te pasamos los precios según curso y horas.</li>
-    </ul>
-  </section>
-
-  <section class="wrap">
-    <div class="cierre">
-      <h2>¿Hablamos?</h2>
-      <p>Te contamos horarios, grupos y precios sin compromiso.</p>
-      <p class="botones">
-        <a class="btn" href="contacto.html">Contactar</a>
-      </p>
-    </div>
-  </section>
-
+  <div id="searchResults" hidden>
+    <div class="section-label" id="resultsLabel">Resultados</div>
+    <div class="topic-list" id="resultsList"></div>
+  </div>
 </main>
-
 <footer class="pie">
   <div class="wrap">
-    &copy; 2026 NAcademy · <a href="sobre-mi.html">Sobre mí</a> · <a href="contacto.html">Contacto</a>
+    &copy; 2026 NAcademy
   </div>
 </footer>
+<script>
+  (function () {
+    var TOPICS = [{"title": "Tema 1: Trabajo y energía", "subject": "2º Bachillerato · Física", "code": "T1", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de trabajo y energía.", "url": "apuntes/fisica-2-bach/t1-trabajo-y-energia.html", "haystack": "tema-1-trabajo-y-energia-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-trabajo-y-energia"}, {"title": "Tema 2: Campo gravitatorio", "subject": "2º Bachillerato · Física", "code": "T2", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de campo gravitatorio y órbitas.", "url": "apuntes/fisica-2-bach/t2-campo-gravitatorio.html", "haystack": "tema-2-campo-gravitatorio-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-campo-gravitatorio-y-orbitas"}, {"title": "Tema 3: Campo eléctrico", "subject": "2º Bachillerato · Física", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos por concepto.", "url": "apuntes/fisica-2-bach/t3-campo-electrico.html", "haystack": "tema-3-campo-electrico-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-por-concepto"}, {"title": "Tema 3: Descuento simple", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos de descuento simple.", "url": "apuntes/gestion-financiera/t3-descuento-simple.html", "haystack": "tema-3-descuento-simple-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-de-descuento-simple"}, {"title": "Tema 4: Cuentas corrientes y cuentas de crédito", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T4", "summary": "Resumen básico, formulario del método hamburgués y cuentas de crédito, cuestiones y ejercicios propuestos.", "url": "apuntes/gestion-financiera/t4-cuentas-corrientes-y-de-credito.html", "haystack": "tema-4-cuentas-corrientes-y-cuentas-de-credito-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-del-metodo-hamburgues-y-cuentas-de-credito-cuestiones-y-ejercicios-propuestos"}, {"title": "Relative Clauses", "subject": "1º Bachillerato · Inglés", "code": "RC", "summary": "Resumen básico, tabla de pronombres relativos y ejercicios progresivos de Relative Clauses.", "url": "apuntes/ingles-1-bach/relative-clauses.html", "haystack": "relative-clauses-ingles-1-bach-ingles-1-bachillerato-resumen-basico-tabla-de-pronombres-relativos-y-ejercicios-progresivos-de-relative-clauses"}];
+    var STORAGE_KEY = 'nacademy_course';
+    var input = document.getElementById('searchInput');
+    var clearBtn = document.getElementById('searchClear');
+    var browseView = document.getElementById('browseView');
+    var searchResults = document.getElementById('searchResults');
+    var resultsList = document.getElementById('resultsList');
+    var resultsLabel = document.getElementById('resultsLabel');
 
+    function norm(str) {
+      return str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    }
+
+    function esc(str) {
+      var d = document.createElement('div');
+      d.textContent = str;
+      return d.innerHTML;
+    }
+
+    function applyCourse(course) {
+      var chips = document.querySelectorAll('.chip');
+      if (!chips.length) return;
+      var valid = false;
+      chips.forEach(function (c) {
+        if (c.getAttribute('data-course') === course) valid = true;
+      });
+      if (!valid) course = 'all';
+      chips.forEach(function (c) {
+        c.classList.toggle('active', c.getAttribute('data-course') === course);
+      });
+      document.querySelectorAll('.course-group').forEach(function (grp) {
+        grp.style.display = (course === 'all' || grp.getAttribute('data-course') === course) ? '' : 'none';
+      });
+      try { localStorage.setItem(STORAGE_KEY, course); } catch (e) {}
+    }
+
+    function runSearch() {
+      var q = norm(input.value || '');
+      clearBtn.classList.toggle('visible', q.length > 0);
+      if (!q) {
+        browseView.hidden = false;
+        searchResults.hidden = true;
+        return;
+      }
+      var words = q.split(/\s+/);
+      var matches = TOPICS.filter(function (t) {
+        var h = t.haystack.replace(/-/g, ' ');
+        return words.every(function (w) { return h.indexOf(w) !== -1; });
+      });
+      browseView.hidden = true;
+      searchResults.hidden = false;
+      resultsLabel.textContent = matches.length + (matches.length === 1 ? ' tema encontrado' : ' temas encontrados');
+      if (!matches.length) {
+        resultsList.innerHTML = '<div class="empty-state">No hay temas que coincidan con esa búsqueda.</div>';
+        return;
+      }
+      resultsList.innerHTML = matches.map(function (t) {
+        var sum = t.summary ? '<p class="topic-summary">' + esc(t.summary) + '</p>' : '';
+        return '<a class="topic-card" href="' + t.url + '">' +
+          '<span class="topic-code">' + esc(t.code) + '</span>' +
+          '<span class="topic-info">' +
+            '<span class="topic-subject-pill">' + esc(t.subject) + '</span>' +
+            '<span class="topic-title">' + esc(t.title) + '</span>' +
+            sum +
+          '</span>' +
+          '<span class="chevron" aria-hidden="true">›</span>' +
+        '</a>';
+      }).join('');
+    }
+
+    input.addEventListener('input', runSearch);
+    clearBtn.addEventListener('click', function () {
+      input.value = '';
+      runSearch();
+      input.focus();
+    });
+
+    document.querySelectorAll('.chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        applyCourse(chip.getAttribute('data-course'));
+      });
+    });
+
+    try {
+      var saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) applyCourse(saved);
+    } catch (e) {}
+  })();
+</script>
 </body>
 </html>

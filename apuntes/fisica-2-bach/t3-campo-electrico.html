@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tema 3: Campo eléctrico · NAcademy</title>
+  <meta name="description" content="Tema 3: Campo eléctrico — Física 2º Bach.">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="icon" href="../../images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css?v=f0cc6946">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="index.html" class="back-btn" aria-label="Volver a Física"><span class="back-arrow">←</span><span>Física</span></a>
+    <a href="../../index.html" class="brand brand-compact" aria-label="NAcademy Inicio">
+      <img src="../../images/logo-n.png" alt="N" width="28" height="28">
+      <span>Academy</span>
+    </a>
+  </div>
+</header>
+<main class="wrap">
+  <article class="article-shell">
+    <div class="note-header">
+      <span class="subject-stage">2º Bachillerato · Física</span>
+      <h1>Tema 3: Campo eléctrico</h1>
+    </div>
+    <nav class="toc-bar" aria-label="Secciones del tema"><a class="toc-pill" href="#sec-1-resumen-basico">Resumen</a><a class="toc-pill" href="#sec-2-formulario">Formulario</a><a class="toc-pill" href="#sec-3-cuestiones-para-trabajar-en-clase">Cuestiones</a><a class="toc-pill" href="#sec-4-ejercicios-propuestos-por-conceptos">Ejercicios</a><a class="toc-pill" href="#resultados">Resultados</a></nav>
+    <div class="note-body">
+<h2 id="sec-1-resumen-basico">1. Resumen básico</h2>
+<ul><li><strong>Carga eléctrica ($q$):</strong> propiedad de la materia que puede ser positiva o negativa. Se mide en culombios ($\text{C}$). Cargas del mismo signo se repelen; de signo opuesto se atraen.</li><li><strong>Ley de Coulomb:</strong> fuerza electrostática entre dos cargas puntuales en reposo, proporcional al producto de las cargas e inversamente proporcional al cuadrado de la distancia.</li><li><strong>Campo eléctrico ($\vec E$):</strong> perturbación del espacio creada por una o varias cargas. Se define como la fuerza eléctrica por unidad de carga positiva. Es una magnitud <strong>vectorial</strong> y el campo es <strong>conservativo</strong>.</li><li><strong>Principio de superposición:</strong> el campo total creado por varias cargas es la suma vectorial de los campos individuales; el potencial total es la suma algebraica (escalar) de los potenciales individuales.</li><li><strong>Líneas de campo:</strong> tangentes a $\vec E$ en cada punto; salen de cargas positivas, entran en negativas y nunca se cruzan.</li><li><strong>Potencial eléctrico ($V$):</strong> energía potencial eléctrica por unidad de carga positiva en un punto (tomando $V = 0$ en el infinito). Es una magnitud <strong>escalar</strong>.</li><li><strong>Superficies equipotenciales:</strong> puntos con el mismo potencial; son siempre perpendiculares a las líneas de campo.</li><li><strong>Trabajo y energía:</strong> al ser el campo eléctrico conservativo, el trabajo del campo depende solo de los puntos inicial y final, y se conserva la energía mecánica ($E_c + E_p = \text{cte}$) cuando solo actúa la fuerza eléctrica.</li><li><strong>Conductores en equilibrio:</strong> el campo en el interior de un conductor en equilibrio es nulo y toda la carga neta reside en su superficie.</li></ul>
+<figure class="figura"><img src="../figuras/fig-t3-campo-carga.svg" alt="fig t3 campo carga" loading="lazy"></figure>
+<figure class="figura"><img src="../figuras/fig-t3-dipolo.svg" alt="fig t3 dipolo" loading="lazy"></figure>
+<hr>
+<h2 id="sec-2-formulario">2. Formulario</h2>
+<p><strong>Constantes y datos habituales:</strong></p>
+<ul><li>$k = \dfrac{1}{4\pi\varepsilon_0} = 9\cdot 10^9\ \text{N·m}^2/\text{C}^2 \qquad \varepsilon_0 = 8{,}85\cdot 10^{-12}\ \text{C}^2/(\text{N·m}^2)$</li><li>Electrón: $q_e = -1{,}6\cdot 10^{-19}\ \text{C}$, $m_e = 9{,}1\cdot 10^{-31}\ \text{kg}$</li><li>Protón: $q_p = +1{,}6\cdot 10^{-19}\ \text{C}$, $m_p = 1{,}67\cdot 10^{-27}\ \text{kg}$</li><li>Prefijos: $1\,\mu\text{C} = 10^{-6}\ \text{C}$, $1\,\text{nC} = 10^{-9}\ \text{C}$</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Magnitud / Caso</th><th>Fórmula</th><th>Unidades (SI)</th></tr></thead><tbody><tr><td>Ley de Coulomb</td><td>$F = k\,\dfrac{\lvert q_1\rvert\,\lvert q_2\rvert}{r^2}$</td><td>$\text{N}$</td></tr><tr><td>Campo eléctrico (definición)</td><td>$\vec E = \dfrac{\vec F}{q_0}$</td><td>$\text{N/C} = \text{V/m}$</td></tr><tr><td>Fuerza en un campo eléctrico</td><td>$\vec F = q\,\vec E$</td><td>$\text{N}$</td></tr><tr><td>Campo de una carga puntual</td><td>$E = k\,\dfrac{\lvert Q\rvert}{r^2}$</td><td>$\text{N/C}$</td></tr><tr><td>Potencial de una carga puntual</td><td>$V = k\,\dfrac{Q}{r}$</td><td>$\text{V} = \text{J/C}$</td></tr><tr><td>Energía potencial eléctrica</td><td>$E_p = q\,V = k\,\dfrac{q_1 q_2}{r}$</td><td>$\text{J}$</td></tr><tr><td>Trabajo del campo eléctrico ($A \to B$)</td><td>$W_{\text{campo}} = -\Delta E_p = q\,(V_A - V_B)$</td><td>$\text{J}$</td></tr><tr><td>Conservación de energía mecánica</td><td>$\Delta E_c + \Delta E_p = 0 \iff \tfrac{1}{2}mv_B^2 - \tfrac{1}{2}mv_A^2 = q\,(V_A - V_B)$</td><td>$\text{J}$</td></tr><tr><td>Relación campo uniforme y potencial</td><td>$V_B - V_A = -\vec E \cdot \Delta\vec r$</td><td>$\text{V}$</td></tr><tr><td>Lámina plana no conductora</td><td>$E = \dfrac{\sigma}{2\varepsilon_0}$</td><td>$\text{N/C}$</td></tr><tr><td>Superficie de conductor / Dos placas paralelas</td><td>$E = \dfrac{\sigma}{\varepsilon_0}$ (interior conductor: $E = 0$)</td><td>$\text{N/C}$</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-3-cuestiones-para-trabajar-en-clase">3. Cuestiones para trabajar en clase</h2>
+<ol><li>Dos cargas puntuales se repelen con una fuerza $F$. Si reducimos a la mitad la distancia entre ellas manteniendo las cargas constantes, ¿cómo cambia la fuerza?</li><li>Dos cargas positivas iguales $+q$ están separadas una distancia $d$. En el punto medio del segmento que las une, ¿se anula el campo eléctrico? ¿Y el potencial eléctrico?</li><li>En una región donde existe un campo eléctrico uniforme $\vec E$ dirigido hacia la derecha, ¿qué puntos tienen mayor potencial: los de la izquierda o los de la derecha? ¿Cómo cambia el potencial si nos desplazamos perpendicularmente al campo?</li><li>Se liberan desde el reposo un protón y un electrón en una región con campo eléctrico uniforme. ¿Hacia dónde se mueve cada uno en relación con el potencial eléctrico? ¿Cómo varían su energía cinética y su energía potencial?</li><li>¿Por qué las líneas de campo eléctrico nunca pueden cortarse? ¿Cuánto vale el campo eléctrico en el interior de una esfera metálica hueca cargada en equilibrio?</li><li>Un protón entra con velocidad horizontal $\vec v_0$ en una región con un campo eléctrico uniforme vertical hacia abajo. Describe la forma de su trayectoria e indica cómo varía su energía cinética.</li></ol>
+<hr>
+<h2 id="sec-4-ejercicios-propuestos-por-conceptos">4. Ejercicios propuestos (por conceptos)</h2>
+<ol><li><em>(Ley de Coulomb)</em> Dos cargas puntuales $q_1 = +3\,\mu\text{C}$ y $q_2 = -5\,\mu\text{C}$ están separadas $0{,}5\ \text{m}$ en el vacío. Calcula el módulo de la fuerza entre ellas e indica si es atractiva o repulsiva.</li><li><em>(Campo de una carga)</em> Una carga puntual $Q = -6\ \text{nC}$ está situada en el origen de coordenadas. Calcula el vector campo eléctrico en el punto $P(0{,}3;\ 0)\ \text{m}$.</li><li><em>(Superposición en línea y fuerza)</em> Dos cargas $q_1 = +4\,\mu\text{C}$ en $x = 0$ y $q_2 = -4\,\mu\text{C}$ en $x = 2\ \text{m}$. a) Calcula el campo eléctrico total en el punto medio $P(1,\ 0)\ \text{m}$. b) Calcula el módulo y sentido de la fuerza sobre una carga $q' = -2\,\mu\text{C}$ colocada en $P$.</li><li><em>(Superposición en 2D)</em> Dos cargas positivas iguales $q = +2\,\mu\text{C}$ están en $A(0,\ 0)\ \text{m}$ y $B(0{,}6;\ 0)\ \text{m}$. Calcula el vector campo eléctrico total y su módulo en $P(0{,}6;\ 0{,}8)\ \text{m}$.</li><li><em>(Punto de campo nulo)</em> Dos cargas positivas $q_1 = +2\,\mu\text{C}$ en $x = 0$ y $q_2 = +8\,\mu\text{C}$ en $x = 3\ \text{m}$. Determina en qué punto del segmento que las une se anula el campo eléctrico.</li><li><em>(Potencial y trabajo)</em> Dos cargas $q_1 = +4\,\mu\text{C}$ en $(0,\ 2)\ \text{m}$ y $q_2 = -4\,\mu\text{C}$ en $(0,\ -2)\ \text{m}$. a) Calcula el potencial en $A(2,\ 0)\ \text{m}$ y en $B(0,\ 4)\ \text{m}$. b) Calcula el trabajo realizado por el campo al trasladar una carga $q' = +1\,\mu\text{C}$ desde $A$ hasta $B$ e interpreta su signo.</li><li><em>(Conservación de la energía)</em> Una carga fija $Q = +5\,\mu\text{C}$ está en el origen. A $0{,}5\ \text{m}$ de ella se suelta desde el reposo una partícula de carga $q = +2\,\mu\text{C}$ y masa $m = 4\cdot 10^{-4}\ \text{kg}$. Calcula la velocidad que alcanza al pasar a $1{,}5\ \text{m}$ de $Q$ y la velocidad límite en el infinito.</li><li><em>(Equilibrio en campo uniforme)</em> Una esfera de masa $m = 5\ \text{g}$ cuelga de un hilo y, al aplicar un campo eléctrico horizontal uniforme de $E = 2\,000\ \text{N/C}$, el hilo forma un ángulo de $30^\circ$ con la vertical ($g = 9{,}8\ \text{m/s}^2$). Calcula la carga de la esfera y la tensión del hilo.</li><li><em>(Frenado en campo uniforme)</em> Un protón entra con velocidad $v_0 = 2\cdot 10^5\ \text{m/s}$ en un campo eléctrico uniforme de $500\ \text{N/C}$ dirigido en sentido contrario a su velocidad. Calcula la distancia que recorre hasta detenerse y la diferencia de potencial entre el punto de entrada y el de parada.</li><li><em>(Condensador y tiro parabólico)</em> Dos placas paralelas horizontales de $8\ \text{cm}$ de longitud y separadas $2\ \text{cm}$ crean en su interior un campo eléctrico uniforme vertical de $200\ \text{N/C}$ dirigido hacia abajo. Un electrón entra por el centro paralelamente a las placas con $v_0 = 4\cdot 10^6\ \text{m/s}$. Calcula su desviación vertical al salir de las placas e indica hacia qué placa se curva.</li></ol>
+<details id="resultados" class="callout callout-solucion"><summary>Resultados finales (para comprobar)</summary><div class="callout-body"><ol><li>$F = 0{,}54\ \text{N}$, atractiva.</li><li>$\vec E = -600\,\hat{i}\ \text{N/C}$.</li><li>a) $\vec E = +7{,}2\cdot 10^4\,\hat{i}\ \text{N/C}$; b) $F = 0{,}144\ \text{N}$, hacia $-x$.</li><li>$\vec E = (10\,800\,\hat{i} + 42\,525\,\hat{j})\ \text{N/C}$; $|\vec E| \approx 4{,}39\cdot 10^4\ \text{N/C}$.</li><li>En $x = 1{,}0\ \text{m}$.</li><li>a) $V_A = 0\ \text{V}$, $V_B = 12\,000\ \text{V}$; b) $W_{\text{campo}} = -0{,}012\ \text{J}$.</li><li>$v(1{,}5\ \text{m}) \approx 24{,}5\ \text{m/s}$; $v(\infty) = 30\ \text{m/s}$.</li><li>$q \approx 1{,}41\cdot 10^{-5}\ \text{C}$; $T \approx 0{,}0566\ \text{N}$.</li><li>$d \approx 0{,}418\ \text{m}$; $\Delta V \approx +209\ \text{V}$.</li><li>$y \approx 7{,}03\ \text{mm}$ hacia la placa superior (positiva).</li></ol></div></details>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Otros temas"><a class="pager-link" href="t2-campo-gravitatorio.html"><span class="pager-dir">← Anterior</span><span class="pager-title">Tema 2: Campo gravitatorio</span></a><div></div></nav>
+</main>
+<button class="top-fab" id="topFab" type="button" aria-label="Volver arriba">↑</button>
+<footer class="pie">
+  <div class="wrap">
+    &copy; 2026 NAcademy
+  </div>
+</footer>
+<script>
+  (function () {
+    var fab = document.getElementById('topFab');
+    if (!fab) return;
+    window.addEventListener('scroll', function () {
+      fab.classList.toggle('show', window.scrollY > 360);
+    }, { passive: true });
+    fab.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+</body>
+</html>

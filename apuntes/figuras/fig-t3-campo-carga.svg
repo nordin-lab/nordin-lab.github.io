@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <defs>
+    <marker id="ac" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/>
+    </marker>
+  </defs>
+  <rect width="600" height="300" fill="white"/>
+  <!-- Carga positiva: el campo sale -->
+  <text x="150" y="28" font-family="Helvetica" font-size="15" font-weight="bold" fill="#2c3e50" text-anchor="middle">Carga positiva: E sale</text>
+  <circle cx="150" cy="150" r="22" fill="#c0392b"/>
+  <text x="150" y="157" font-family="Helvetica" font-size="18" font-weight="bold" fill="white" text-anchor="middle">+</text>
+  <line x1="180" y1="150" x2="225" y2="150" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="171" y1="171" x2="203" y2="203" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="150" y1="180" x2="150" y2="225" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="129" y1="171" x2="97" y2="203" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="120" y1="150" x2="75" y2="150" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="129" y1="129" x2="97" y2="97" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="150" y1="120" x2="150" y2="75" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="171" y1="129" x2="203" y2="97" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+
+  <!-- Carga negativa: el campo entra -->
+  <text x="450" y="28" font-family="Helvetica" font-size="15" font-weight="bold" fill="#2c3e50" text-anchor="middle">Carga negativa: E entra</text>
+  <circle cx="450" cy="150" r="22" fill="#2980b9"/>
+  <text x="450" y="159" font-family="Helvetica" font-size="20" font-weight="bold" fill="white" text-anchor="middle">−</text>
+  <line x1="525" y1="150" x2="480" y2="150" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="503" y1="203" x2="471" y2="171" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="450" y1="225" x2="450" y2="180" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="397" y1="203" x2="429" y2="171" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="375" y1="150" x2="420" y2="150" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="397" y1="97" x2="429" y2="129" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="450" y1="75" x2="450" y2="120" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+  <line x1="503" y1="97" x2="471" y2="129" stroke="#2980b9" stroke-width="2.5" marker-end="url(#ac)"/>
+
+  <text x="300" y="270" font-family="Helvetica" font-size="13" font-weight="bold" fill="#2c3e50" text-anchor="middle">E = k·|Q|/r²   (radial, depende de r, no de la carga de prueba)</text>
+  <text x="300" y="290" font-family="Helvetica" font-size="12" fill="#2c3e50" text-anchor="middle">Figura esquemática: longitud de flecha constante, solo muestra la dirección.</text>
+</svg>

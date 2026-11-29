@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320">
+  <defs>
+    <marker id="flecha" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect width="500" height="320" fill="white"/>
+  <!-- Orbita circular de radio r = 2R (medido desde el centro de la Tierra) -->
+  <circle cx="250" cy="150" r="100" fill="none" stroke="#7f8c8d" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- Tierra: radio R = 50 px -->
+  <circle cx="250" cy="150" r="50" fill="#3498db" stroke="#1f618d" stroke-width="2"/>
+  <text x="222" y="155" font-family="Helvetica" font-size="13" fill="white">Tierra</text>
+  <!-- Radio terrestre R -->
+  <line x1="250" y1="150" x2="200" y2="150" stroke="#2c3e50" stroke-width="2"/>
+  <text x="212" y="142" font-family="Helvetica" font-size="14" fill="#2c3e50">R</text>
+  <!-- Radio orbital r = 2R -->
+  <line x1="250" y1="150" x2="350" y2="150" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="290" y="142" font-family="Helvetica" font-size="14" fill="#2c3e50">r = 2R</text>
+  <!-- Altura h = R sobre la superficie -->
+  <line x1="300" y1="165" x2="350" y2="165" stroke="#7f8c8d" stroke-width="1"/>
+  <text x="304" y="182" font-family="Helvetica" font-size="13" fill="#7f8c8d">h = R</text>
+  <!-- Satelite -->
+  <circle cx="350" cy="150" r="7" fill="#2c3e50"/>
+  <text x="362" y="140" font-family="Helvetica" font-size="13" fill="#2c3e50">satélite m</text>
+  <!-- Gravedad g: hacia el centro de la Tierra -->
+  <line x1="343" y1="155" x2="300" y2="200" stroke="#c0392b" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <text x="312" y="222" font-family="Helvetica" font-size="15" font-weight="bold" fill="#c0392b">g (hacia la Tierra)</text>
+  <!-- Velocidad v: tangente a la orbita -->
+  <line x1="350" y1="143" x2="350" y2="85" stroke="#27ae60" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <text x="358" y="82" font-family="Helvetica" font-size="15" font-weight="bold" fill="#27ae60">v</text>
+  <!-- Formula resumen -->
+  <text x="20" y="305" font-family="Helvetica" font-size="13" fill="#2c3e50">g = g₀/4 a r = 2R · v = √(GM/r)</text>
+</svg>

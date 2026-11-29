@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="310" viewBox="0 0 500 310">
+  <defs>
+    <marker id="al" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7f8c8d"/>
+    </marker>
+  </defs>
+  <rect width="500" height="300" fill="white"/>
+  <text x="250" y="25" font-family="Helvetica" font-size="15" font-weight="bold" fill="#2c3e50" text-anchor="middle">Líneas de campo de dos cargas opuestas</text>
+  <!-- Arcos de + a - (de arriba y de abajo), ninguna linea se cruza -->
+  <path d="M190,150 Q250,30 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M190,150 Q250,270 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M190,150 Q250,90 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M190,150 Q250,210 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M190,150 Q250,60 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M190,150 Q250,240 308,150" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <!-- Lineas que salen hacia fuera de + y entran por fuera de - -->
+  <path d="M150,150 L40,150" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <path d="M350,150 L460,150" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <path d="M150,150 Q90,70 40,40" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <path d="M150,150 Q90,230 40,260" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <path d="M350,150 Q410,70 460,40" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <path d="M350,150 Q410,230 460,260" fill="none" stroke="#2980b9" stroke-width="2" marker-end="url(#al)"/>
+  <!-- Cargas -->
+  <circle cx="170" cy="150" r="22" fill="#c0392b"/>
+  <text x="170" y="158" font-family="Helvetica" font-size="20" font-weight="bold" fill="white" text-anchor="middle">+</text>
+  <circle cx="330" cy="150" r="22" fill="#2980b9"/>
+  <text x="330" y="159" font-family="Helvetica" font-size="22" font-weight="bold" fill="white" text-anchor="middle">−</text>
+  <text x="250" y="284" font-family="Helvetica" font-size="12" fill="#2c3e50" text-anchor="middle">Salen de + y entran en −. Son tangentes al campo y no se cruzan.</text>
+  <text x="250" y="300" font-family="Helvetica" font-size="12" fill="#2c3e50" text-anchor="middle">Más juntas = campo más intenso.</text>
+</svg>

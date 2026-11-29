@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tema 3: Descuento simple · NAcademy</title>
+  <meta name="description" content="Tema 3: Descuento simple — Gestión Financiera.">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="icon" href="../../images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css?v=f0cc6946">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="index.html" class="back-btn" aria-label="Volver a Gestión Financiera"><span class="back-arrow">←</span><span>Gestión Financiera</span></a>
+    <a href="../../index.html" class="brand brand-compact" aria-label="NAcademy Inicio">
+      <img src="../../images/logo-n.png" alt="N" width="28" height="28">
+      <span>Academy</span>
+    </a>
+  </div>
+</header>
+<main class="wrap">
+  <article class="article-shell">
+    <div class="note-header">
+      <span class="subject-stage">FP · Adm. y Finanzas · Gestión Financiera</span>
+      <h1>Tema 3: Descuento simple</h1>
+    </div>
+    <nav class="toc-bar" aria-label="Secciones del tema"><a class="toc-pill" href="#sec-1-resumen-basico">Resumen</a><a class="toc-pill" href="#sec-2-formulario">Formulario</a><a class="toc-pill" href="#sec-3-cuestiones-para-trabajar-en-clase">Cuestiones</a><a class="toc-pill" href="#sec-4-ejercicios-propuestos-por-conceptos">Ejercicios</a><a class="toc-pill" href="#resultados">Resultados</a></nav>
+    <div class="note-body">
+<h2 id="sec-1-resumen-basico">1. Resumen básico</h2>
+<ul><li><strong>Descuento simple:</strong> operación financiera que permite adelantar hoy el cobro de un capital con vencimiento futuro. La diferencia entre el importe futuro (<strong>nominal</strong>, $N$ o $C_n$) y el importe recibido hoy (<strong>efectivo</strong>, $E$ o $C_0$) es el <strong>descuento</strong> ($D$).</li><li><strong>Descuento racional o matemático ($D_r$):</strong> se calcula aplicando el tipo de interés $i$ sobre el <strong>valor actual</strong> ($C_0$). Equivale a actualizar mediante capitalización simple.</li><li><strong>Descuento comercial o bancario ($D_c$):</strong> se calcula aplicando el tipo de descuento $d$ sobre el <strong>valor nominal</strong> ($N$). Es el utilizado por los bancos al negociar letras de cambio y pagarés.</li><li><strong>Valor líquido ($VL$):</strong> importe neto que recibe el cliente tras restar al nominal el descuento comercial, las comisiones bancarias ($c$) y los gastos ($g$).</li><li><strong>Remesa de efectos y for-fait:</strong> conjunto de varios efectos negociados a la vez. El <strong>for-fait</strong> es un tanto único anual equivalente que engloba descuento, comisiones y gastos.</li><li><strong>Equivalencia financiera:</strong> dos conjuntos de capitales son financieramente equivalentes en una fecha de comparación si la suma de sus valores efectivos en dicha fecha coincide. Cuando el nominal sustitutivo coincide con la suma de los nominales originales se obtiene el <strong>vencimiento medio</strong>.</li></ul>
+<hr>
+<h2 id="sec-2-formulario">2. Formulario</h2>
+<p><em>(Convenciones habituales: año comercial $= 360\ \text{días}$; año civil $= 365\ \text{días}$; $1\,‰ = 0{,}001$. El tiempo $n$ se expresa en las mismas unidades que el tanto).</em></p>
+<div class="table-wrap"><table><thead><tr><th>Concepto / Operación</th><th>Fórmula</th></tr></thead><tbody><tr><td>Descuento racional (valor actual y descuento)</td><td>$C_0 = \dfrac{C_n}{1 + i\,n} \qquad D_r = C_0\,i\,n = \dfrac{C_n\,i\,n}{1 + i\,n}$</td></tr><tr><td>Descuento comercial (descuento y efectivo)</td><td>$D_c = N\,d\,n = \dfrac{N\,d\,\text{días}}{360} \qquad E = N - D_c = N\,(1 - d\,n)$</td></tr><tr><td>Relación entre $D_c$ y $D_r$ (igual $N$, $i$, $n$)</td><td>$D_c = D_r\,(1 + i\,n) \qquad N = \dfrac{D_c \cdot D_r}{D_c - D_r}$</td></tr><tr><td>Tantos equivalentes ($D_c = D_r$)</td><td>$d = \dfrac{i}{1 + i\,n} \qquad i = \dfrac{d}{1 - d\,n}$</td></tr><tr><td>Valor líquido (1 efecto)</td><td>$VL = N - D_c - c - g$</td></tr><tr><td>Remesa de efectos</td><td>$D_c^{\text{total}} = \sum \dfrac{N_i\,d_i\,\text{días}_i}{360} \qquad VL = \sum N_i - D_c^{\text{total}} - \sum c_i - \sum g_i$</td></tr><tr><td>For-fait (líquido y tanto ideal)</td><td>$VL = \sum N_i - \dfrac{f\,\sum (N_i\,\text{días}_i)}{360} \qquad f = \dfrac{(\sum D_c + \sum c + \sum g)\cdot 360}{\sum (N_i\,\text{días}_i)}$</td></tr><tr><td>Equivalencia financiera (comercial)</td><td>$\sum N_i\,(1 - d\,n_i) = \sum N'_j\,(1 - d\,n'_j)$</td></tr><tr><td>Vencimiento medio ($\sum N_i = N$)</td><td>$\bar n = \dfrac{\sum (N_i\,t_i)}{\sum N_i}$</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-3-cuestiones-para-trabajar-en-clase">3. Cuestiones para trabajar en clase</h2>
+<ol><li>Para un mismo nominal, mismo tanto y mismo plazo, ¿qué descuento es mayor: el comercial o el racional? ¿Por qué?</li><li>¿Qué diferencia existe entre el valor efectivo ($E$) y el valor líquido ($VL$) de una letra descontada?</li><li>¿Qué representa el tanto <em>for-fait ideal</em> en una remesa de efectos?</li><li>¿En qué caso el cálculo del vencimiento de una letra única que sustituye a varias no depende del tipo de descuento aplicado?</li><li>Si el banco aplica una comisión del $4\,‰$ con un mínimo de $6\ €$ sobre una letra de $1.000\ €$, ¿qué importe cobra en concepto de comisión?</li></ol>
+<hr>
+<h2 id="sec-4-ejercicios-propuestos-por-conceptos">4. Ejercicios propuestos (por conceptos)</h2>
+<p><em>(Usa año comercial de 360 días salvo que el enunciado indique otra base).</em></p>
+<ol><li><em>(Comercial vs racional)</em> Un efecto de $6.000\ €$ vence dentro de $90\ \text{días}$ y se descuenta al $8\,\%$ simple anual. Calcula el descuento y el valor efectivo aplicándole: a) descuento comercial; b) descuento racional.</li><li><em>(Despejes)</em> a) Calcula el nominal de una letra que, descontada comercialmente al $6\,\%$ anual durante $180\ \text{días}$, produce un efectivo de $4.850\ €$. b) Una letra de $8.000\ €$ que vence en $90\ \text{días}$ ofrece un efectivo de $7.840\ €$; calcula el tanto comercial anual aplicado.</li><li><em>(Relación racional–comercial)</em> a) Calcula el tanto de descuento comercial anual equivalente a un $9\,\%$ racional anual para una operación de $120\ \text{días}$. b) El producto de los descuentos comercial y racional de un efecto es $900.000$ y su diferencia es $45\ €$; calcula el nominal del efecto.</li><li><em>(Valor líquido y mínimos)</em> Se descuenta una letra de $1.500\ €$ con vencimiento a $60\ \text{días}$ al $10\,\%$ anual comercial. El banco cobra una comisión del $4\,‰$ (mínimo $8\ €$) y gastos de correo de $1{,}50\ €$. Calcula el valor líquido recibido.</li><li><em>(Remesa y for-fait ideal)</em> Una empresa descuenta al $12\,\%$ comercial anual una remesa con $0{,}50\ €$ de correo por efecto y las comisiones siguientes: $4\,‰$ para domiciliados, $7\,‰$ para no domiciliados y doble comisión si superan $90\ \text{días}$. Efectos: $3.000\ €$ a $30\ \text{días}$ (domiciliado), $5.000\ €$ a $60\ \text{días}$ (no domiciliado) y $4.000\ €$ a $100\ \text{días}$ (domiciliado). Calcula el valor líquido total y el for-fait ideal.</li><li><em>(For-fait inverso)</em> Al descontar un efecto de $25.000\ €$ a $45\ \text{días}$ con una comisión del $5\,‰$ (sin gastos fijos), el banco indica que el for-fait equivalente de la operación es del $13\,\%$ anual. Calcula el tanto de descuento comercial aplicado.</li><li><em>(Equivalencia y vencimiento común)</em> Dos letras de $2.000\ €$ (vence en $30\ \text{días}$) y $3.000\ €$ (vence en $90\ \text{días}$) se sustituyen hoy por una única letra de $5.050\ €$ al $12\,\%$ comercial anual. Calcula el vencimiento común de la nueva letra.</li><li><em>(Vencimiento medio con pago al contado)</em> Dos efectos de $4.000\ €$ (a $45\ \text{días}$) y $6.000\ €$ (a $90\ \text{días}$) se sustituyen hoy por un pago al contado de $2.000\ €$ y una letra única de $8.000\ €$. Calcula el vencimiento de esta letra para que no exista lesión de intereses.</li></ol>
+<details id="resultados" class="callout callout-solucion"><summary>Resultados finales (para comprobar)</summary><div class="callout-body"><ol><li>a) $D_c = 120{,}00\ €$, $E_c = 5.880{,}00\ €$; b) $D_r = 117{,}65\ €$, $E_r = 5.882{,}35\ €$.</li><li>a) $N = 5.000{,}00\ €$; b) $d = 8{,}00\,\%$.</li><li>a) $d \approx 8{,}74\,\%$; b) $N = 20.000{,}00\ €$.</li><li>$VL = 1.465{,}50\ €$.</li><li>$VL = 11.656{,}17\ €$; $f \approx 15{,}67\,\%$.</li><li>$d = 9{,}00\,\%$.</li><li>$t \approx 95\ \text{días}$.</li><li>$t = 90\ \text{días}$.</li></ol></div></details>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Otros temas"><div></div><a class="pager-link pager-next" href="t4-cuentas-corrientes-y-de-credito.html"><span class="pager-dir">Siguiente →</span><span class="pager-title">Tema 4: Cuentas corrientes y cuentas de crédito</span></a></nav>
+</main>
+<button class="top-fab" id="topFab" type="button" aria-label="Volver arriba">↑</button>
+<footer class="pie">
+  <div class="wrap">
+    &copy; 2026 NAcademy
+  </div>
+</footer>
+<script>
+  (function () {
+    var fab = document.getElementById('topFab');
+    if (!fab) return;
+    window.addEventListener('scroll', function () {
+      fab.classList.toggle('show', window.scrollY > 360);
+    }, { passive: true });
+    fab.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+</body>
+</html>

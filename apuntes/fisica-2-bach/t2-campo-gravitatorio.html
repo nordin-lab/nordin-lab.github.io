@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tema 2: Campo gravitatorio · NAcademy</title>
+  <meta name="description" content="Tema 2: Campo gravitatorio — Física 2º Bach.">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="icon" href="../../images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css?v=f0cc6946">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="index.html" class="back-btn" aria-label="Volver a Física"><span class="back-arrow">←</span><span>Física</span></a>
+    <a href="../../index.html" class="brand brand-compact" aria-label="NAcademy Inicio">
+      <img src="../../images/logo-n.png" alt="N" width="28" height="28">
+      <span>Academy</span>
+    </a>
+  </div>
+</header>
+<main class="wrap">
+  <article class="article-shell">
+    <div class="note-header">
+      <span class="subject-stage">2º Bachillerato · Física</span>
+      <h1>Tema 2: Campo gravitatorio</h1>
+    </div>
+    <nav class="toc-bar" aria-label="Secciones del tema"><a class="toc-pill" href="#sec-1-resumen-basico">Resumen</a><a class="toc-pill" href="#sec-2-formulario">Formulario</a><a class="toc-pill" href="#sec-3-cuestiones-para-trabajar-en-clase">Cuestiones</a><a class="toc-pill" href="#sec-4-ejercicios-propuestos">Ejercicios</a><a class="toc-pill" href="#resultados">Resultados</a></nav>
+    <div class="note-body">
+<h2 id="sec-1-resumen-basico">1. Resumen básico</h2>
+<ul><li><strong>Ley de gravitación universal:</strong> dos masas puntuales se atraen con una fuerza proporcional al producto de sus masas e inversamente proporcional al cuadrado de la distancia que separa sus centros.</li><li><strong>Campo gravitatorio ($\vec g$):</strong> fuerza gravitatoria por unidad de masa en un punto del espacio. Es una magnitud vectorial, central, siempre atractiva y conservativa.</li><li><strong>Principio de superposición:</strong> el campo gravitatorio creado por varias masas es la suma vectorial de los campos individuales; el potencial gravitatorio total es la suma escalar de los potenciales individuales.</li><li><strong>Potencial ($V$) y energía potencial ($E_p$):</strong> tomando origen cero en el infinito, ambos son siempre negativos debido al carácter atractivo de la gravedad.</li><li><strong>Órbitas circulares:</strong> la fuerza gravitatoria actúa como fuerza centrípeta. El periodo y el radio orbital están relacionados por la tercera ley de Kepler ($T^2/r^3 = \text{cte}$).</li><li><strong>Velocidad de escape ($v_e$):</strong> velocidad mínima necesaria desde una distancia $r$ para llegar al infinito con velocidad nula ($E_m = 0$).</li></ul>
+<figure class="figura"><img src="../figuras/fig-t2-campo-vector.svg" alt="fig t2 campo vector" loading="lazy"></figure>
+<figure class="figura"><img src="../figuras/fig-orbita-satelite.svg" alt="fig orbita satelite" loading="lazy"></figure>
+<hr>
+<h2 id="sec-2-formulario">2. Formulario</h2>
+<p><strong>Constantes y datos habituales:</strong></p>
+<ul><li>$G = 6{,}67\cdot 10^{-11}\ \text{N·m}^2/\text{kg}^2$</li><li>Tierra: $M_T = 5{,}98\cdot 10^{24}\ \text{kg}$, $R_T = 6{,}37\cdot 10^6\ \text{m}$, $g_0 = 9{,}8\ \text{m/s}^2$</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Magnitud / Caso</th><th>Fórmula</th><th>Unidades (SI)</th></tr></thead><tbody><tr><td>Fuerza gravitatoria</td><td>$F = G\,\dfrac{M\,m}{r^2}$</td><td>$\text{N}$</td></tr><tr><td>Campo gravitatorio</td><td>$\vec g = \dfrac{\vec F}{m} = -G\,\dfrac{M}{r^2}\,\hat u_r$</td><td>$\text{m/s}^2 = \text{N/kg}$</td></tr><tr><td>Gravedad en superficie y a altura $h$</td><td>$g_0 = G\,\dfrac{M}{R^2} \qquad g(h) = g_0\left(\dfrac{R}{R+h}\right)^2$</td><td>$\text{m/s}^2$</td></tr><tr><td>Potencial gravitatorio</td><td>$V = -G\,\dfrac{M}{r}$</td><td>$\text{J/kg}$</td></tr><tr><td>Energía potencial gravitatoria</td><td>$E_p = m\,V = -G\,\dfrac{M\,m}{r}$</td><td>$\text{J}$</td></tr><tr><td>Trabajo del campo ($A \to B$)</td><td>$W_{\text{campo}} = -\Delta E_p = m\,(V_A - V_B)$</td><td>$\text{J}$</td></tr><tr><td>Velocidad orbital circular</td><td>$v = \sqrt{\dfrac{GM}{r}}$</td><td>$\text{m/s}$</td></tr><tr><td>Periodo orbital (3ª ley de Kepler)</td><td>$T = \dfrac{2\pi r}{v} \qquad T^2 = \dfrac{4\pi^2}{GM}\,r^3$</td><td>$\text{s}$</td></tr><tr><td>Energías en órbita circular</td><td>$E_c = \dfrac{GMm}{2r} \qquad E_p = -\dfrac{GMm}{r} \qquad E_m = -\dfrac{GMm}{2r}$</td><td>$\text{J}$</td></tr><tr><td>Velocidad de escape</td><td>$v_e = \sqrt{\dfrac{2GM}{R}} = \sqrt{2g_0 R}$</td><td>$\text{m/s}$</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-3-cuestiones-para-trabajar-en-clase">3. Cuestiones para trabajar en clase</h2>
+<ol><li>Entre dos masas puntuales separadas una distancia $d$, ¿puede anularse el campo gravitatorio en algún punto? ¿Y el potencial gravitatorio?</li><li>¿Por qué ni la velocidad orbital ni la velocidad de escape dependen de la masa del satélite?</li><li>¿Qué significado físico tiene que la energía mecánica de un satélite en órbita sea negativa?</li><li>Si un satélite en órbita circular pierde energía mecánica por rozamiento con las capas altas de la atmósfera, ¿aumenta o disminuye su radio orbital? ¿Y su velocidad?</li><li>¿Qué relación existe entre la velocidad de escape y la velocidad orbital circular a la misma distancia del centro de un planeta?</li></ol>
+<hr>
+<h2 id="sec-4-ejercicios-propuestos">4. Ejercicios propuestos</h2>
+<ol><li><em>(Gravedad a altura)</em> Calcula el módulo de la intensidad del campo gravitatorio terrestre a una altura $h = 1\,000\ \text{km}$ sobre la superficie.</li><li><em>(Punto de campo nulo)</em> Dos masas puntuales $M_1 = 4\ \text{kg}$ en $x = 0$ y $M_2 = 16\ \text{kg}$ en $x = 6\ \text{m}$. Determina en qué punto del segmento que las une se anula el campo gravitatorio.</li><li><em>(Potencial y trabajo)</em> Calcula el potencial gravitatorio terrestre en la superficie ($r = R_T$) y a una altura igual al radio terrestre ($r = 2R_T$). Determina el trabajo realizado por el campo gravitatorio al trasladar una masa de $500\ \text{kg}$ entre ambos puntos e interpreta su signo.</li><li><em>(Órbita circular)</em> Un satélite de $800\ \text{kg}$ describe una órbita circular alrededor de la Tierra a una altura $h = 630\ \text{km}$ ($r = 7{,}00\cdot 10^6\ \text{m}$). Calcula su velocidad orbital, su periodo y su energía mecánica.</li><li><em>(Velocidad de escape)</em> Marte tiene una masa $M_M = 6{,}42\cdot 10^{23}\ \text{kg}$ y un radio $R_M = 3{,}39\cdot 10^6\ \text{m}$. Calcula la gravedad en su superficie y la velocidad de escape desde Marte.</li><li><em>(Cambio de órbita)</em> Calcula la energía mínima necesaria para trasladar un satélite de $1\,000\ \text{kg}$ desde una órbita circular de radio $r_1 = 7{,}0\cdot 10^6\ \text{m}$ hasta otra órbita circular de radio $r_2 = 1{,}4\cdot 10^7\ \text{m}$ alrededor de la Tierra.</li></ol>
+<details id="resultados" class="callout callout-solucion"><summary>Resultados finales (para comprobar)</summary><div class="callout-body"><ol><li>$g \approx 7{,}34\ \text{m/s}^2$.</li><li>En $x = 2{,}0\ \text{m}$.</li><li>$V(R_T) \approx -6{,}26\cdot 10^7\ \text{J/kg}$; $V(2R_T) \approx -3{,}13\cdot 10^7\ \text{J/kg}$; $W_{\text{campo}} \approx -1{,}57\cdot 10^{10}\ \text{J}$.</li><li>$v \approx 7\,549\ \text{m/s}$; $T \approx 5\,827\ \text{s}$ ($\approx 97{,}1\ \text{min}$); $E_m \approx -2{,}28\cdot 10^{10}\ \text{J}$.</li><li>$g_M \approx 3{,}73\ \text{m/s}^2$; $v_e \approx 5\,026\ \text{m/s}$ ($5{,}03\ \text{km/s}$).</li><li>$W = \Delta E_m \approx 1{,}42\cdot 10^{10}\ \text{J}$.</li></ol></div></details>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Otros temas"><a class="pager-link" href="t1-trabajo-y-energia.html"><span class="pager-dir">← Anterior</span><span class="pager-title">Tema 1: Trabajo y energía</span></a><a class="pager-link pager-next" href="t3-campo-electrico.html"><span class="pager-dir">Siguiente →</span><span class="pager-title">Tema 3: Campo eléctrico</span></a></nav>
+</main>
+<button class="top-fab" id="topFab" type="button" aria-label="Volver arriba">↑</button>
+<footer class="pie">
+  <div class="wrap">
+    &copy; 2026 NAcademy
+  </div>
+</footer>
+<script>
+  (function () {
+    var fab = document.getElementById('topFab');
+    if (!fab) return;
+    window.addEventListener('scroll', function () {
+      fab.classList.toggle('show', window.scrollY > 360);
+    }, { passive: true });
+    fab.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+</body>
+</html>

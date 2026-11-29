@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tema 4: Cuentas corrientes y cuentas de crédito · NAcademy</title>
+  <meta name="description" content="Tema 4: Cuentas corrientes y cuentas de crédito — Gestión Financiera.">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="icon" href="../../images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css?v=f0cc6946">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="index.html" class="back-btn" aria-label="Volver a Gestión Financiera"><span class="back-arrow">←</span><span>Gestión Financiera</span></a>
+    <a href="../../index.html" class="brand brand-compact" aria-label="NAcademy Inicio">
+      <img src="../../images/logo-n.png" alt="N" width="28" height="28">
+      <span>Academy</span>
+    </a>
+  </div>
+</header>
+<main class="wrap">
+  <article class="article-shell">
+    <div class="note-header">
+      <span class="subject-stage">FP · Adm. y Finanzas · Gestión Financiera</span>
+      <h1>Tema 4: Cuentas corrientes y cuentas de crédito</h1>
+    </div>
+    <nav class="toc-bar" aria-label="Secciones del tema"><a class="toc-pill" href="#sec-1-resumen-basico">Resumen</a><a class="toc-pill" href="#sec-2-formulario">Formulario</a><a class="toc-pill" href="#sec-3-cuestiones-para-trabajar-en-clase">Cuestiones</a><a class="toc-pill" href="#sec-4-ejercicios-propuestos-por-conceptos">Ejercicios</a><a class="toc-pill" href="#resultados">Resultados</a></nav>
+    <div class="note-body">
+<h2 id="sec-1-resumen-basico">1. Resumen básico</h2>
+<ul><li><strong>Cuenta corriente:</strong> producto financiero de <strong>pasivo</strong> orientado al servicio de caja (ingresos, pagos, cheques, recibos y transferencias). Los saldos positivos son <strong>acreedores</strong> (a favor del cliente) y los saldos negativos son <strong>deudores</strong> o en descubierto (a favor del banco).</li><li><strong>Fecha de operación y fecha valor:</strong> la fecha de operación es el día en que se realiza el movimiento; la <strong>fecha valor</strong> es el día a partir del cual el capital comienza o deja de generar intereses (regulada por la Circular 8/1990 del Banco de España).</li><li><strong>Método hamburgués:</strong> procedimiento habitual de liquidación de cuentas basado en el cálculo de los <strong>números comerciales</strong> ($\lvert \text{Saldo}\rvert \times \text{días}$) a partir de los saldos ordenados por fecha valor.</li><li><strong>Cuenta de crédito (póliza):</strong> producto financiero de <strong>activo</strong> por el que la entidad pone a disposición del cliente fondos hasta un <strong>límite máximo ($L$)</strong> durante un plazo determinado. Se pagan intereses por las cantidades dispuestas (y a un tipo superior por los posibles <strong>excesos</strong> sobre el límite), además de las comisiones pactadas (apertura, corretaje, disponibilidad sobre saldo medio no dispuesto y comisión sobre máximo excedido).</li></ul>
+<figure class="figura"><img src="../figuras/fig-t4-saldo-generico.svg" alt="fig t4 saldo generico" loading="lazy"></figure>
+<hr>
+<h2 id="sec-2-formulario">2. Formulario</h2>
+<h3>2.1 Cuenta corriente (método hamburgués · base 365 días)</h3>
+<div class="table-wrap"><table><thead><tr><th>Concepto</th><th>Fórmula</th></tr></thead><tbody><tr><td>Número comercial</td><td>$N = \lvert \text{Saldo}\rvert \cdot \text{días}$</td></tr><tr><td>Intereses acreedores / deudores</td><td>$I_a = \dfrac{\sum N_a \cdot i_a}{365} \qquad I_d = \dfrac{\sum N_d \cdot i_d}{365}$</td></tr><tr><td>Retención fiscal (IRC / IRPF)</td><td>$\text{IRC} = I_a \cdot r$</td></tr><tr><td>Saldo nuevo de cuenta (SNC)</td><td>$SNC = \text{Saldo final} + I_a - \text{IRC} - I_d - \text{Comisiones}$</td></tr></tbody></table></div>
+<h3>2.2 Cuenta de crédito (método hamburgués · base 360 días)</h3>
+<div class="table-wrap"><table><thead><tr><th>Concepto</th><th>Fórmula</th></tr></thead><tbody><tr><td>Intereses deudores / excedidos / acreedores</td><td>$I_d = \dfrac{\sum N_d \cdot i_d}{360} \qquad I_e = \dfrac{\sum N_e \cdot i_e}{360} \qquad I_a = \dfrac{\sum N_a \cdot i_a}{360}$</td></tr><tr><td>Saldo medio dispuesto (SMD)</td><td>$\text{SMD} = \dfrac{\sum N_d}{T} \quad (T = \text{días totales del periodo})$</td></tr><tr><td>Saldo medio no dispuesto (SMND)</td><td>$\text{SMND} = \text{Límite} - \text{SMD}$</td></tr><tr><td>Comisión de disponibilidad</td><td>$\text{Com}_{\text{disp}} = \text{SMND} \cdot \text{tanto}$</td></tr><tr><td>Comisión por máximo excedido</td><td>$\text{Com}_{\text{exc}} = \text{Mayor saldo excedido} \cdot \text{tanto}$</td></tr><tr><td>Saldo nuevo de cuenta (SNC)</td><td>$SNC = \text{Saldo final} - I_d - I_e + I_a - \text{IRC} - \text{Com}_{\text{disp}} - \text{Com}_{\text{exc}} - \text{Gastos}$</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-3-cuestiones-para-trabajar-en-clase">3. Cuestiones para trabajar en clase</h2>
+<ol><li>Un cliente realiza un ingreso de $1.500\ €$ el 28 de febrero con fecha valor 3 de marzo. Si la liquidación es el 31 de marzo, ¿cuántos días genera intereses ese ingreso y por qué?</li><li>¿Qué diferencia hay entre una cuenta corriente y una cuenta de crédito desde el punto de vista del balance del banco? ¿Y entre una cuenta de crédito y un préstamo?</li><li>Indica si los siguientes movimientos se anotan en el <strong>Debe</strong> o en el <strong>Haber</strong>: <em>dividendo pasivo</em>, <em>abonaré</em>, <em>su orden de transferencia</em>, <em>su remesa de efectos</em> y <em>efecto devuelto</em>.</li><li>En una cuenta de crédito con límite de $20.000\ €$, el saldo deudor alcanza $-23.000\ €$ durante $10\ \text{días}$. ¿Qué números comerciales se anotan en la columna de deudores y cuáles en la de excedidos?</li><li>¿Sobre qué tipo de intereses se aplica la retención del IRC/IRPF?</li></ol>
+<hr>
+<h2 id="sec-4-ejercicios-propuestos-por-conceptos">4. Ejercicios propuestos (por conceptos)</h2>
+<ol><li><em>(Cuenta corriente con descubierto)</em> Liquida al 31 de marzo (base 365) una cuenta corriente con tipo acreedor $2\,\%$, deudor $12\,\%$ y retención $19\,\%$. Movimientos (fecha valor): 1/3 apertura $+2.000\ €$; 5/3 ingreso $+1.000\ €$; 25/3 pago de cheque $-4.000\ €$. Calcula los números comerciales, intereses, retención y SNC.</li><li><em>(Cuenta corriente con cambio de tipo y fecha valor desordenada)</em> Liquida al 30 de junio (base 365) una cuenta corriente con IRC $19\,\%$ y comisión de mantenimiento de $5\ €$. Tipos iniciales: acreedor $1\,\%$, deudor $14\,\%$; el <strong>15 de mayo</strong> cambian a acreedor $0{,}5\,\%$ y deudor $18\,\%$. Movimientos:</li></ol>
+<ul><li>FO 1/4 (FV 1/4): Apertura $+3.000\ €$.</li><li>FO 20/4 (FV 20/4): Letra a su cargo $4.200\ €$.</li><li>FO 21/4 (FV 12/4): Transferencia a su favor $800\ €$.</li><li>FO 24/5 (FV 25/5): Su remesa de efectos $2.500\ €$.</li><li>FO 10/6 (FV 10/6): Recibo de la luz $600\ €$.</li></ul>
+<ol><li><em>(Liquidación directa desde sumas)</em> Liquida por el método hamburgués (base 365) una cuenta corriente sabiendo que el saldo acreedor es $8.500\ €$, la suma de números deudores es $36.500$, la de acreedores $146.000$, $i_d = 15\,\%$, $i_a = 1\,\%$, IRC $19\,\%$ y comisión por apunte de $0{,}25\ €$ (12 apuntes).</li><li><em>(Cuenta de crédito sin excedido)</em> Póliza con límite $10.000\ €$, del 1/4 al 30/6 ($90\ \text{días}$), tipo deudor $12\,\%$ (base 360) y comisión de disponibilidad del $0{,}5\,\%$ trimestral. Movimientos (FV): 1/4 apertura ($0\ €$); 10/4 disposición $6.000\ €$; 20/5 ingreso $2.000\ €$; 15/6 disposición $5.000\ €$. Calcula intereses, SMD, SMND, comisión de disponibilidad y SNC.</li><li><em>(Cuenta de crédito con exceso sobre límite)</em> Póliza abierta el 1/1 con liquidación el 1/4 ($90\ \text{días}$, año no bisiesto, base 360), límite $20.000\ €$, comisión de apertura $0{,}5\,\%$ y corretaje $0{,}2\,\%$ (ambos sobre el límite el 1/1), $i_d = 10\,\%$, $i_e = 24\,\%$, comisión de disponibilidad $0{,}4\,\%$ y comisión sobre mayor excedido $1\,\%$. Movimientos (FV): 11/1 pago a proveedores $12.000\ €$; 10/2 pago de nóminas $10.000\ €$; 2/3 cobro de clientes $8.000\ €$. Calcula la liquidación completa y el SNC.</li></ol>
+<details id="resultados" class="callout callout-solucion"><summary>Resultados finales (para comprobar)</summary><div class="callout-body"><ol><li>$I_a = 3{,}73\ €$, $\text{IRC} = 0{,}71\ €$, $I_d = 1{,}97\ €$, $SNC = -998{,}95\ €$.</li><li>$I_d = 5{,}81\ €$, $I_a = 2{,}61\ €$, $\text{IRC} = 0{,}50\ €$, $SNC = 1.491{,}30\ €$.</li><li>$I_d = 15{,}00\ €$, $I_a = 4{,}00\ €$, $\text{IRC} = 0{,}76\ €$, $SNC = 8.485{,}24\ €$.</li><li>$I_d = 159{,}67\ €$, $\text{SMD} = 5.322{,}22\ €$, $\text{SMND} = 4.677{,}78\ €$, $\text{Com}_{\text{disp}} = 23{,}39\ €$, $SNC = -9.183{,}06\ €$.</li><li>$I_d = 330{,}50\ €$, $I_e = 28{,}53\ €$, $\text{Com}_{\text{disp}} = 27{,}12\ €$, $\text{Com}_{\text{exc}} = 21{,}40\ €$, $SNC = -14.547{,}55\ €$.</li></ol></div></details>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Otros temas"><a class="pager-link" href="t3-descuento-simple.html"><span class="pager-dir">← Anterior</span><span class="pager-title">Tema 3: Descuento simple</span></a><div></div></nav>
+</main>
+<button class="top-fab" id="topFab" type="button" aria-label="Volver arriba">↑</button>
+<footer class="pie">
+  <div class="wrap">
+    &copy; 2026 NAcademy
+  </div>
+</footer>
+<script>
+  (function () {
+    var fab = document.getElementById('topFab');
+    if (!fab) return;
+    window.addEventListener('scroll', function () {
+      fab.classList.toggle('show', window.scrollY > 360);
+    }, { passive: true });
+    fab.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+</body>
+</html>
