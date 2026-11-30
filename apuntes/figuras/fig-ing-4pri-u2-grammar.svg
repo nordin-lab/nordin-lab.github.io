@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <style>
+      .h1 { font-size: 19px; font-weight: 800; fill: #1b2a4a; }
+      .h2 { font-size: 15px; font-weight: 800; fill: #1b2a4a; }
+      .txt { font-size: 13px; font-weight: 600; fill: #475569; }
+      .word { font-size: 20px; font-weight: 900; }
+      .ex { font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .tr { font-size: 12px; font-weight: 500; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect width="820" height="560" rx="18" fill="#f8fafc"/>
+
+  <!-- SECTION 1: THIS / THAT / THESE / THOSE -->
+  <rect x="20" y="18" width="780" height="252" rx="16" fill="#ffffff" stroke="#d7e2f0" stroke-width="2"/>
+  <text x="410" y="48" text-anchor="middle" class="h1">1. Demostrativos: THIS · THAT · THESE · THOSE</text>
+
+  <!-- 2x2 grid -->
+  <!-- THIS -->
+  <g transform="translate(38, 66)">
+    <rect width="364" height="86" rx="12" fill="#e6f7f8" stroke="#2b8f96" stroke-width="2"/>
+    <text x="18" y="28" class="word" fill="#1b6b70">THIS</text>
+    <text x="80" y="26" class="txt">1 cosa · CERCA (aquí)</text>
+    <!-- hand near 1 cup -->
+    <circle cx="34" cy="58" r="10" fill="#ffb74d" stroke="#c77800" stroke-width="2"/>
+    <line x1="48" y1="58" x2="74" y2="58" stroke="#1b6b70" stroke-width="3"/>
+    <polygon points="72,53 82,58 72,63" fill="#1b6b70"/>
+    <!-- 1 cup -->
+    <rect x="92" y="45" width="22" height="24" rx="4" fill="#4db6ac" stroke="#1b6b70" stroke-width="2"/>
+    <text x="134" y="55" class="ex">This cup is blue.</text>
+    <text x="134" y="73" class="tr">(Esta taza es azul.)</text>
+  </g>
+
+  <!-- THAT -->
+  <g transform="translate(418, 66)">
+    <rect width="364" height="86" rx="12" fill="#eef4fc" stroke="#2f6f9f" stroke-width="2"/>
+    <text x="18" y="28" class="word" fill="#1e4e79">THAT</text>
+    <text x="82" y="26" class="txt">1 cosa · LEJOS (allí)</text>
+    <!-- hand far from 1 cup -->
+    <circle cx="34" cy="58" r="10" fill="#ffb74d" stroke="#c77800" stroke-width="2"/>
+    <line x1="48" y1="58" x2="112" y2="58" stroke="#1e4e79" stroke-width="3" stroke-dasharray="6 4"/>
+    <polygon points="110,53 120,58 110,63" fill="#1e4e79"/>
+    <rect x="128" y="45" width="22" height="24" rx="4" fill="#64b5f6" stroke="#1e4e79" stroke-width="2"/>
+    <text x="166" y="55" class="ex">That cup is red.</text>
+    <text x="166" y="73" class="tr">(Esa/Aquella taza es roja.)</text>
+  </g>
+
+  <!-- THESE -->
+  <g transform="translate(38, 166)">
+    <rect width="364" height="86" rx="12" fill="#edf9f0" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="18" y="28" class="word" fill="#1e6346">THESE</text>
+    <text x="96" y="26" class="txt">2 o más · CERCA (aquí)</text>
+    <circle cx="34" cy="58" r="10" fill="#ffb74d" stroke="#c77800" stroke-width="2"/>
+    <line x1="48" y1="58" x2="70" y2="58" stroke="#1e6346" stroke-width="3"/>
+    <polygon points="68,53 78,58 68,63" fill="#1e6346"/>
+    <!-- 2 cups -->
+    <rect x="86" y="46" width="18" height="22" rx="3" fill="#81c784" stroke="#1e6346" stroke-width="2"/>
+    <rect x="108" y="46" width="18" height="22" rx="3" fill="#81c784" stroke="#1e6346" stroke-width="2"/>
+    <text x="138" y="55" class="ex">These cups are mine.</text>
+    <text x="138" y="73" class="tr">(Estas tazas son mías.)</text>
+  </g>
+
+  <!-- THOSE -->
+  <g transform="translate(418, 166)">
+    <rect width="364" height="86" rx="12" fill="#f5f0fc" stroke="#6b4c9a" stroke-width="2"/>
+    <text x="18" y="28" class="word" fill="#52367c">THOSE</text>
+    <text x="100" y="26" class="txt">2 o más · LEJOS (allí)</text>
+    <circle cx="34" cy="58" r="10" fill="#ffb74d" stroke="#c77800" stroke-width="2"/>
+    <line x1="48" y1="58" x2="100" y2="58" stroke="#52367c" stroke-width="3" stroke-dasharray="6 4"/>
+    <polygon points="98,53 108,58 98,63" fill="#52367c"/>
+    <rect x="115" y="46" width="18" height="22" rx="3" fill="#b39ddb" stroke="#52367c" stroke-width="2"/>
+    <rect x="137" y="46" width="18" height="22" rx="3" fill="#b39ddb" stroke="#52367c" stroke-width="2"/>
+    <text x="166" y="55" class="ex">Those cups are big.</text>
+    <text x="166" y="73" class="tr">(Esas tazas son grandes.)</text>
+  </g>
+
+  <!-- SECTION 2: WHOSE...? & POSSESSIVE PRONOUNS -->
+  <rect x="20" y="286" width="780" height="256" rx="16" fill="#ffffff" stroke="#d7e2f0" stroke-width="2"/>
+  <text x="410" y="316" text-anchor="middle" class="h1">2. ¿De quién es? · WHOSE + Pronombres posesivos</text>
+
+  <!-- Question boxes -->
+  <rect x="44" y="330" width="356" height="46" rx="10" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="222" y="351" text-anchor="middle" font-size="14" font-weight="800" fill="#8d5a00">1 cosa:  Whose is this jacket?</text>
+  <text x="222" y="368" text-anchor="middle" font-size="12" font-weight="600" fill="#7c632b">→ It's mine. / It's hers.</text>
+
+  <rect x="420" y="330" width="356" height="46" rx="10" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="598" y="351" text-anchor="middle" font-size="14" font-weight="800" fill="#8d5a00">2 o más:  Whose are these plates?</text>
+  <text x="598" y="368" text-anchor="middle" font-size="12" font-weight="600" fill="#7c632b">→ They're ours. / They're theirs.</text>
+
+  <!-- 6 possessive pronoun badges -->
+  <!-- MINE -->
+  <g transform="translate(44, 392)">
+    <rect width="114" height="90" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="57" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">I (yo)</text>
+    <text x="57" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#0c4a6e">mine</text>
+    <text x="57" y="76" text-anchor="middle" class="tr">mío / mía</text>
+  </g>
+  <!-- YOURS -->
+  <g transform="translate(168, 392)">
+    <rect width="114" height="90" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="57" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">You (tú)</text>
+    <text x="57" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#14532d">yours</text>
+    <text x="57" y="76" text-anchor="middle" class="tr">tuyo / tuya</text>
+  </g>
+  <!-- HIS -->
+  <g transform="translate(292, 392)">
+    <rect width="114" height="90" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="57" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">He (él)</text>
+    <text x="57" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#78350f">his</text>
+    <text x="57" y="76" text-anchor="middle" class="tr">suyo (de él)</text>
+  </g>
+  <!-- HERS -->
+  <g transform="translate(416, 392)">
+    <rect width="114" height="90" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="57" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#be185d">She (ella)</text>
+    <text x="57" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#831843">hers</text>
+    <text x="57" y="76" text-anchor="middle" class="tr">suyo (de ella)</text>
+  </g>
+  <!-- OURS -->
+  <g transform="translate(540, 392)">
+    <rect width="114" height="90" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="57" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">We (nos.)</text>
+    <text x="57" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#4c1d95">ours</text>
+    <text x="57" y="76" text-anchor="middle" class="tr">nuestro/a</text>
+  </g>
+  <!-- THEIRS -->
+  <g transform="translate(664, 392)">
+    <rect width="112" height="90" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <text x="56" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#c2410c">They (ellos)</text>
+    <text x="56" y="54" text-anchor="middle" font-size="20" font-weight="900" fill="#7c2d12">theirs</text>
+    <text x="56" y="76" text-anchor="middle" class="tr">suyo (de ellos)</text>
+  </g>
+
+  <text x="410" y="520" text-anchor="middle" font-size="13" font-weight="700" fill="#1b2a4a">
+    ¡Recuerda! Detrás de <tspan fill="#0284c7">mine, yours, his, hers, ours, theirs</tspan> NO se pone el objeto: "It's mine." (NO "It's mine cup")
+  </text>
+</svg>
