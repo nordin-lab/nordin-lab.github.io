@@ -13,17 +13,15 @@
   <meta name="theme-color" content="#1b2a4a">
   <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=0bd5a96e">
+  <link rel="stylesheet" href="css/style.css?v=e49bda0b">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-inner">
-    <a href="index.html" class="brand">
-      <img src="images/logo-n.png" alt="N" width="32" height="32">
-      <span>Academy</span>
-    </a>
-    <span class="header-tag">Apuntes</span>
+    <a href="index.html" class="brand brand-icon-only" aria-label="NAcademy Inicio" title="Inicio"><img src="images/logo-n.png" alt="NAcademy" width="32" height="32"></a>
+    
   </div>
+  
 </header>
 <main class="wrap">
   <section class="hero">
@@ -32,14 +30,14 @@
   </section>
 
   <div class="search-box">
-    <span class="search-icon" aria-hidden="true">⌕</span>
+    <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></span>
     <input class="search-input" id="searchInput" type="search" placeholder="Buscar curso, asignatura o tema…" autocomplete="off" aria-label="Buscar curso, asignatura o tema">
     <button class="search-clear" id="searchClear" type="button" aria-label="Limpiar búsqueda">×</button>
   </div>
 
   <div id="browseView">
-    <div class="chips" role="group" aria-label="Filtrar por curso"><button class="chip active" type="button" data-course="all">Todos</button><button class="chip" type="button" data-course="4-primaria">4º Primaria</button><button class="chip" type="button" data-course="4-eso">4º ESO</button><button class="chip" type="button" data-course="1-bachillerato">1º Bachillerato</button><button class="chip" type="button" data-course="2-bachillerato">2º Bachillerato</button><button class="chip" type="button" data-course="fp-adm-y-finanzas">FP · Adm. y Finanzas</button></div>
-    <section class="course-group" data-course="4-primaria"><div class="section-label">4º Primaria</div><div class="subject-grid"><a class="subject-card" href="apuntes/ingles-4-primaria/index.html" style="--accent: #1b2a4a;"><span class="subject-meta"><span class="subject-name">Inglés</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="4-eso"><div class="section-label">4º ESO</div><div class="subject-grid"><a class="subject-card" href="apuntes/matematicas-4-eso/index.html" style="--accent: #2b8f96;"><span class="subject-meta"><span class="subject-name">Matemáticas</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="1-bachillerato"><div class="section-label">1º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/ingles-1-bach/index.html" style="--accent: #2f6f9f;"><span class="subject-meta"><span class="subject-name">Inglés</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="2-bachillerato"><div class="section-label">2º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/fisica-2-bach/index.html" style="--accent: #2e7d5b;"><span class="subject-meta"><span class="subject-name">Física</span><span class="subject-count">3 temas</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section><section class="course-group" data-course="fp-adm-y-finanzas"><div class="section-label">FP · Adm. y Finanzas</div><div class="subject-grid"><a class="subject-card" href="apuntes/gestion-financiera/index.html" style="--accent: #6b4c9a;"><span class="subject-meta"><span class="subject-name">Gestión Financiera</span><span class="subject-count">2 temas</span></span><span class="chevron" aria-hidden="true">›</span></a></div></section>
+    <div class="chips" role="group" aria-label="Filtrar por curso"><button class="chip active" type="button" data-course="all">Todos</button><button class="chip" type="button" data-course="3-primaria">3º Primaria</button><button class="chip" type="button" data-course="4-primaria">4º Primaria</button><button class="chip" type="button" data-course="4-eso">4º ESO</button><button class="chip" type="button" data-course="1-bachillerato">1º Bachillerato</button><button class="chip" type="button" data-course="2-bachillerato">2º Bachillerato</button><button class="chip" type="button" data-course="fp-adm-y-finanzas">FP · Adm. y Finanzas</button></div>
+    <section class="course-group" data-course="3-primaria"><div class="section-label">3º Primaria</div><div class="subject-grid"><a class="subject-card" href="apuntes/matematicas-3-primaria/index.html" style="--accent: #1b2a4a;"><span class="subject-meta"><span class="subject-name">Matemáticas</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section><section class="course-group" data-course="4-primaria"><div class="section-label">4º Primaria</div><div class="subject-grid"><a class="subject-card" href="apuntes/ingles-4-primaria/index.html" style="--accent: #2b8f96;"><span class="subject-meta"><span class="subject-name">Inglés</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section><section class="course-group" data-course="4-eso"><div class="section-label">4º ESO</div><div class="subject-grid"><a class="subject-card" href="apuntes/matematicas-4-eso/index.html" style="--accent: #2f6f9f;"><span class="subject-meta"><span class="subject-name">Matemáticas</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section><section class="course-group" data-course="1-bachillerato"><div class="section-label">1º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/ingles-1-bach/index.html" style="--accent: #2e7d5b;"><span class="subject-meta"><span class="subject-name">Inglés</span><span class="subject-count">1 tema</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section><section class="course-group" data-course="2-bachillerato"><div class="section-label">2º Bachillerato</div><div class="subject-grid"><a class="subject-card" href="apuntes/fisica-2-bach/index.html" style="--accent: #6b4c9a;"><span class="subject-meta"><span class="subject-name">Física</span><span class="subject-count">3 temas</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section><section class="course-group" data-course="fp-adm-y-finanzas"><div class="section-label">FP · Adm. y Finanzas</div><div class="subject-grid"><a class="subject-card" href="apuntes/gestion-financiera/index.html" style="--accent: #b45309;"><span class="subject-meta"><span class="subject-name">Gestión Financiera</span><span class="subject-count">2 temas</span></span><span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span></a></div></section>
   </div>
 
   <div id="searchResults" hidden>
@@ -54,7 +52,7 @@
 </footer>
 <script>
   (function () {
-    var TOPICS = [{"title": "Tema 1: Trabajo y energía", "subject": "2º Bachillerato · Física", "code": "T1", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de trabajo y energía.", "url": "apuntes/fisica-2-bach/t1-trabajo-y-energia.html", "haystack": "tema-1-trabajo-y-energia-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-trabajo-y-energia"}, {"title": "Tema 2: Campo gravitatorio", "subject": "2º Bachillerato · Física", "code": "T2", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de campo gravitatorio y órbitas.", "url": "apuntes/fisica-2-bach/t2-campo-gravitatorio.html", "haystack": "tema-2-campo-gravitatorio-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-campo-gravitatorio-y-orbitas"}, {"title": "Tema 3: Campo eléctrico", "subject": "2º Bachillerato · Física", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos por concepto.", "url": "apuntes/fisica-2-bach/t3-campo-electrico.html", "haystack": "tema-3-campo-electrico-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-por-concepto"}, {"title": "Tema 3: Descuento simple", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos de descuento simple.", "url": "apuntes/gestion-financiera/t3-descuento-simple.html", "haystack": "tema-3-descuento-simple-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-de-descuento-simple"}, {"title": "Tema 4: Cuentas corrientes y cuentas de crédito", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T4", "summary": "Resumen básico, formulario del método hamburgués y cuentas de crédito, cuestiones y ejercicios propuestos.", "url": "apuntes/gestion-financiera/t4-cuentas-corrientes-y-de-credito.html", "haystack": "tema-4-cuentas-corrientes-y-cuentas-de-credito-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-del-metodo-hamburgues-y-cuentas-de-credito-cuestiones-y-ejercicios-propuestos"}, {"title": "Relative Clauses", "subject": "1º Bachillerato · Inglés", "code": "RC", "summary": "Resumen básico, tabla de pronombres relativos y ejercicios progresivos de Relative Clauses.", "url": "apuntes/ingles-1-bach/relative-clauses.html", "haystack": "relative-clauses-ingles-1-bach-ingles-1-bachillerato-resumen-basico-tabla-de-pronombres-relativos-y-ejercicios-progresivos-de-relative-clauses"}, {"title": "Unit 2 · Let's use it again!", "subject": "4º Primaria · Inglés", "code": "U2", "summary": "Resumen visual con dibujos, ejemplos y 6 bloques de ejercicios sobre objetos, materiales, this/that/these/those y posesión (whose / mine, yours...).", "url": "apuntes/ingles-4-primaria/unit-2-let-s-use-it-again.html", "haystack": "unit-2-let-s-use-it-again-ingles-4-primaria-ingles-4-primaria-resumen-visual-con-dibujos-ejemplos-y-6-bloques-de-ejercicios-sobre-objetos-materiales-this-that-these-those-y-posesion-whose-mine-yours"}, {"title": "Monomios y polinomios", "subject": "4º ESO · Matemáticas", "code": "PO", "summary": "Resumen básico, formulario y ejercicios progresivos de valor numérico, operaciones, factor común e identidades notables.", "url": "apuntes/matematicas-4-eso/polinomios.html", "haystack": "monomios-y-polinomios-matematicas-4-eso-matematicas-4-eso-resumen-basico-formulario-y-ejercicios-progresivos-de-valor-numerico-operaciones-factor-comun-e-identidades-notables"}];
+    var TOPICS = [{"title": "Tema 1: Trabajo y energía", "subject": "2º Bachillerato · Física", "code": "T1", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de trabajo y energía.", "url": "apuntes/fisica-2-bach/t1-trabajo-y-energia.html", "haystack": "tema-1-trabajo-y-energia-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-trabajo-y-energia"}, {"title": "Tema 2: Campo gravitatorio", "subject": "2º Bachillerato · Física", "code": "T2", "summary": "Resumen básico, formulario, cuestiones y ejercicios propuestos de campo gravitatorio y órbitas.", "url": "apuntes/fisica-2-bach/t2-campo-gravitatorio.html", "haystack": "tema-2-campo-gravitatorio-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-cuestiones-y-ejercicios-propuestos-de-campo-gravitatorio-y-orbitas"}, {"title": "Tema 3: Campo eléctrico", "subject": "2º Bachillerato · Física", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos por concepto.", "url": "apuntes/fisica-2-bach/t3-campo-electrico.html", "haystack": "tema-3-campo-electrico-fisica-2-bach-fisica-2-bachillerato-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-por-concepto"}, {"title": "Tema 3: Descuento simple", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T3", "summary": "Resumen básico, formulario completo, cuestiones y ejercicios progresivos de descuento simple.", "url": "apuntes/gestion-financiera/t3-descuento-simple.html", "haystack": "tema-3-descuento-simple-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-completo-cuestiones-y-ejercicios-progresivos-de-descuento-simple"}, {"title": "Tema 4: Cuentas corrientes y cuentas de crédito", "subject": "FP · Adm. y Finanzas · Gestión Financiera", "code": "T4", "summary": "Resumen básico, formulario del método hamburgués y cuentas de crédito, cuestiones y ejercicios propuestos.", "url": "apuntes/gestion-financiera/t4-cuentas-corrientes-y-de-credito.html", "haystack": "tema-4-cuentas-corrientes-y-cuentas-de-credito-gestion-financiera-gestion-financiera-fp-adm-y-finanzas-resumen-basico-formulario-del-metodo-hamburgues-y-cuentas-de-credito-cuestiones-y-ejercicios-propuestos"}, {"title": "Relative Clauses", "subject": "1º Bachillerato · Inglés", "code": "RC", "summary": "Resumen básico, tabla de pronombres relativos y ejercicios progresivos de Relative Clauses.", "url": "apuntes/ingles-1-bach/relative-clauses.html", "haystack": "relative-clauses-ingles-1-bach-ingles-1-bachillerato-resumen-basico-tabla-de-pronombres-relativos-y-ejercicios-progresivos-de-relative-clauses"}, {"title": "Unit 2 · Let's use it again!", "subject": "4º Primaria · Inglés", "code": "U2", "summary": "Resumen visual con dibujos, ejemplos y 6 bloques de ejercicios sobre objetos, materiales (plastic, paper, wood, metal, rubber, glass), this/that/these/those y posesión.", "url": "apuntes/ingles-4-primaria/unit-2-let-s-use-it-again.html", "haystack": "unit-2-let-s-use-it-again-ingles-4-primaria-ingles-4-primaria-resumen-visual-con-dibujos-ejemplos-y-6-bloques-de-ejercicios-sobre-objetos-materiales-plastic-paper-wood-metal-rubber-glass-this-that-these-those-y-posesion"}, {"title": "Tema 3 · Multiplica tu salud (La multiplicación)", "subject": "3º Primaria · Matemáticas", "code": "T3", "summary": "Resumen visual de la multiplicación, tablas, doble y triple, método en 4 pasos para resolver problemas y 16 problemas graduados por niveles.", "url": "apuntes/matematicas-3-primaria/t3-multiplica-tu-salud.html", "haystack": "tema-3-multiplica-tu-salud-la-multiplicacion-matematicas-3-primaria-matematicas-3-primaria-resumen-visual-de-la-multiplicacion-tablas-doble-y-triple-metodo-en-4-pasos-para-resolver-problemas-y-16-problemas-graduados-por-niveles"}, {"title": "Monomios y polinomios", "subject": "4º ESO · Matemáticas", "code": "PO", "summary": "Resumen básico, formulario y ejercicios progresivos de valor numérico, operaciones, factor común e identidades notables.", "url": "apuntes/matematicas-4-eso/polinomios.html", "haystack": "monomios-y-polinomios-matematicas-4-eso-matematicas-4-eso-resumen-basico-formulario-y-ejercicios-progresivos-de-valor-numerico-operaciones-factor-comun-e-identidades-notables"}];
     var STORAGE_KEY = 'nacademy_course';
     var input = document.getElementById('searchInput');
     var clearBtn = document.getElementById('searchClear');
@@ -73,7 +71,7 @@
       return d.innerHTML;
     }
 
-    function applyCourse(course) {
+    function applyCourse(course, updateUrl) {
       var chips = document.querySelectorAll('.chip');
       if (!chips.length) return;
       var valid = false;
@@ -82,12 +80,21 @@
       });
       if (!valid) course = 'all';
       chips.forEach(function (c) {
-        c.classList.toggle('active', c.getAttribute('data-course') === course);
+        var isAct = c.getAttribute('data-course') === course;
+        c.classList.toggle('active', isAct);
+        c.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        if (isAct && c.scrollIntoView) {
+          c.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
       });
       document.querySelectorAll('.course-group').forEach(function (grp) {
         grp.style.display = (course === 'all' || grp.getAttribute('data-course') === course) ? '' : 'none';
       });
       try { localStorage.setItem(STORAGE_KEY, course); } catch (e) {}
+      if (updateUrl && window.history && window.history.replaceState) {
+        var nextUrl = course === 'all' ? window.location.pathname : window.location.pathname + '?curso=' + encodeURIComponent(course);
+        window.history.replaceState(null, '', nextUrl);
+      }
     }
 
     function runSearch() {
@@ -119,7 +126,7 @@
             '<span class="topic-title">' + esc(t.title) + '</span>' +
             sum +
           '</span>' +
-          '<span class="chevron" aria-hidden="true">›</span>' +
+          '<span class="chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span>' +
         '</a>';
       }).join('');
     }
@@ -131,16 +138,32 @@
       input.focus();
     });
 
+    document.addEventListener('keydown', function (e) {
+      if (e.key === '/' && document.activeElement !== input && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        input.focus();
+      }
+    });
+
     document.querySelectorAll('.chip').forEach(function (chip) {
       chip.addEventListener('click', function () {
-        applyCourse(chip.getAttribute('data-course'));
+        applyCourse(chip.getAttribute('data-course'), true);
       });
     });
 
+    var urlCourse = null;
     try {
-      var saved = localStorage.getItem(STORAGE_KEY);
-      if (saved) applyCourse(saved);
+      var params = new URLSearchParams(window.location.search);
+      urlCourse = params.get('curso');
     } catch (e) {}
+    if (urlCourse) {
+      applyCourse(urlCourse, false);
+    } else {
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) applyCourse(saved, false);
+      } catch (e) {}
+    }
   })();
 </script>
 </body>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 530" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 19px; font-weight: 800; fill: #1b2a4a; }
+      .sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .step { font-size: 14.5px; font-weight: 800; fill: #1b2a4a; }
+      .body { font-size: 12.5px; font-weight: 600; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect width="820" height="530" rx="18" fill="#f8fafc"/>
+  <text x="410" y="34" text-anchor="middle" class="title">Cómo resolver problemas en 4 pasos (¡sin liarse!)</text>
+  <text x="410" y="54" text-anchor="middle" class="sub">Sigue siempre este orden antes de coger el lápiz para operar</text>
+
+  <!-- 4 STEP CARDS -->
+  <!-- Step 1 -->
+  <g transform="translate(20, 72)">
+    <rect width="182" height="122" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+    <circle cx="30" cy="28" r="14" fill="#0284c7"/>
+    <text x="30" y="33" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">1</text>
+    <text x="52" y="33" class="step" fill="#0c4a6e">LEO BIEN</text>
+    <text x="16" y="62" class="body">Rodeo los NÚMEROS</text>
+    <text x="16" y="82" class="body">y subrayo la</text>
+    <text x="16" y="102" class="body" font-weight="800" fill="#0369a1">PREGUNTA final.</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(218, 72)">
+    <rect width="182" height="122" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <circle cx="30" cy="28" r="14" fill="#d97706"/>
+    <text x="30" y="33" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">2</text>
+    <text x="52" y="33" class="step" fill="#78350f">DIBUJO</text>
+    <text x="16" y="62" class="body">Hago un dibujo rápido</text>
+    <text x="16" y="82" class="body">de las cajas, bolsas</text>
+    <text x="16" y="102" class="body" font-weight="800" fill="#b45309">o grupos iguales.</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(416, 72)">
+    <rect width="182" height="122" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+    <circle cx="30" cy="28" r="14" fill="#16a34a"/>
+    <text x="30" y="33" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">3</text>
+    <text x="52" y="33" class="step" fill="#14532d">ELIJO + − ×</text>
+    <text x="16" y="62" class="body">¿Grupos IGUALES?</text>
+    <text x="16" y="82" class="body" font-weight="800" fill="#15803d">→ ¡MULTIPLICO (×)!</text>
+    <text x="16" y="102" class="body">¿Distintos? + o −</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(614, 72)">
+    <rect width="186" height="122" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+    <circle cx="30" cy="28" r="14" fill="#7c3aed"/>
+    <text x="30" y="33" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">4</text>
+    <text x="52" y="33" class="step" fill="#4c1d95">RESPONDO</text>
+    <text x="16" y="62" class="body">Reviso si el número</text>
+    <text x="16" y="82" class="body">tiene sentido y pongo</text>
+    <text x="16" y="102" class="body" font-weight="800" fill="#6d28d9">la frase completa.</text>
+  </g>
+
+  <!-- DETECTOR OF OPERATIONS -->
+  <rect x="20" y="212" width="780" height="156" rx="16" fill="#ffffff" stroke="#d7e2f0" stroke-width="2"/>
+  <text x="410" y="240" text-anchor="middle" font-size="16" font-weight="800" fill="#1b2a4a">Detector de pistas: ¿Cuándo sumo, resto o multiplico?</text>
+
+  <!-- SUMAR -->
+  <g transform="translate(38, 254)">
+    <rect width="234" height="98" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="117" y="25" text-anchor="middle" font-size="15.5" font-weight="900" fill="#1d4ed8">SUMAR (+)</text>
+    <text x="117" y="47" text-anchor="middle" class="body">Juntar cosas DIFERENTES</text>
+    <text x="117" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">"3 peras y 5 manzanas"</text>
+    <text x="117" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">3 + 5 = 8 frutas</text>
+  </g>
+
+  <!-- RESTAR -->
+  <g transform="translate(293, 254)">
+    <rect width="234" height="98" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+    <text x="117" y="25" text-anchor="middle" font-size="15.5" font-weight="900" fill="#be123c">RESTAR (−)</text>
+    <text x="117" y="47" text-anchor="middle" class="body">Quitar, gastar o comparar</text>
+    <text x="117" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">"se come", "quedan", "faltan"</text>
+    <text x="117" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">12 − 4 = 8 quedan</text>
+  </g>
+
+  <!-- MULTIPLICAR -->
+  <g transform="translate(548, 254)">
+    <rect width="234" height="98" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2.5"/>
+    <text x="117" y="25" text-anchor="middle" font-size="15.5" font-weight="900" fill="#047857">MULTIPLICAR (×)</text>
+    <text x="117" y="47" text-anchor="middle" class="body">Grupos IGUALES repetidos</text>
+    <text x="117" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">"en cada caja", "doble", "triple"</text>
+    <text x="117" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">4 bolsas × 5 = 20</text>
+  </g>
+
+  <!-- WORKED VISUAL EXAMPLE -->
+  <rect x="20" y="384" width="780" height="128" rx="16" fill="#1b2a4a"/>
+  <text x="42" y="412" font-size="14.5" font-weight="800" fill="#ffd54f">EJEMPLO RESUELTO CON DIBUJO:</text>
+  <text x="42" y="434" font-size="13.5" font-weight="600" fill="#ffffff">«En el comedor hay 4 cestas y en CADA cesta hay 5 naranjas. ¿Cuántas naranjas hay en total?»</text>
+
+  <!-- 4 little boxes with "5" inside -->
+  <g transform="translate(42, 450)">
+    <rect x="0" y="0" width="54" height="40" rx="8" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+    <text x="27" y="26" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+
+    <rect x="66" y="0" width="54" height="40" rx="8" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+    <text x="93" y="26" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+
+    <rect x="132" y="0" width="54" height="40" rx="8" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+    <text x="159" y="26" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+
+    <rect x="198" y="0" width="54" height="40" rx="8" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+    <text x="225" y="26" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">5</text>
+
+    <text x="276" y="27" font-size="18" font-weight="900" fill="#7ee0e6">→  4 × 5 = 20</text>
+    <text x="434" y="26" font-size="13.5" font-weight="700" fill="#e2e8f0">Solución: Hay 20 naranjas en total.</text>
+  </g>
+</svg>

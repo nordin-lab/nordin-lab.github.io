@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 19px; font-weight: 800; fill: #1b2a4a; }
+      .sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .hd { font-size: 14px; font-weight: 900; fill: #ffffff; text-anchor: middle; }
+      .cell { font-size: 13.5px; font-weight: 700; fill: #1e293b; text-anchor: middle; }
+      .diag { font-size: 14px; font-weight: 900; fill: #1b2a4a; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="820" height="420" rx="18" fill="#f5f9ff"/>
+  <text x="410" y="32" text-anchor="middle" class="title">Tabla pitagórica de multiplicar (del 1 al 10)</text>
+  <text x="410" y="51" text-anchor="middle" class="sub">Busca un número en la columna izquierda y otro arriba: donde se cruzan está el resultado</text>
+
+  <!-- Grid: 11 cols x 11 rows starting at x=60, y=66; cell=64x29 -->
+  <!-- Header row -->
+  <rect x="60" y="66" width="64" height="30" rx="6" fill="#1b2a4a"/>
+  <text x="92" y="86" class="hd">×</text>
+  <g>
+    <rect x="124" y="66" width="64" height="30" fill="#2b8f96"/><text x="156" y="86" class="hd">1</text>
+    <rect x="188" y="66" width="64" height="30" fill="#2b8f96"/><text x="220" y="86" class="hd">2</text>
+    <rect x="252" y="66" width="64" height="30" fill="#2b8f96"/><text x="284" y="86" class="hd">3</text>
+    <rect x="316" y="66" width="64" height="30" fill="#2b8f96"/><text x="348" y="86" class="hd">4</text>
+    <rect x="380" y="66" width="64" height="30" fill="#2b8f96"/><text x="412" y="86" class="hd">5</text>
+    <rect x="444" y="66" width="64" height="30" fill="#2b8f96"/><text x="476" y="86" class="hd">6</text>
+    <rect x="508" y="66" width="64" height="30" fill="#2b8f96"/><text x="540" y="86" class="hd">7</text>
+    <rect x="572" y="66" width="64" height="30" fill="#2b8f96"/><text x="604" y="86" class="hd">8</text>
+    <rect x="636" y="66" width="64" height="30" fill="#2b8f96"/><text x="668" y="86" class="hd">9</text>
+    <rect x="700" y="66" width="64" height="30" fill="#2b8f96"/><text x="732" y="86" class="hd">10</text>
+  </g>
+
+  <!-- Row 1 -->
+  <rect x="60" y="96" width="64" height="29" fill="#2f6f9f"/><text x="92" y="116" class="hd">1</text>
+  <rect x="124" y="96" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="156" y="116" class="diag">1</text>
+  <rect x="188" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="220" y="116" class="cell">2</text>
+  <rect x="252" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="284" y="116" class="cell">3</text>
+  <rect x="316" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="348" y="116" class="cell">4</text>
+  <rect x="380" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="412" y="116" class="cell">5</text>
+  <rect x="444" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="476" y="116" class="cell">6</text>
+  <rect x="508" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="540" y="116" class="cell">7</text>
+  <rect x="572" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="604" y="116" class="cell">8</text>
+  <rect x="636" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="116" class="cell">9</text>
+  <rect x="700" y="96" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="732" y="116" class="cell">10</text>
+
+  <!-- Row 2 -->
+  <rect x="60" y="125" width="64" height="29" fill="#2f6f9f"/><text x="92" y="145" class="hd">2</text>
+  <rect x="124" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="156" y="145" class="cell">2</text>
+  <rect x="188" y="125" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="220" y="145" class="diag">4</text>
+  <rect x="252" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="284" y="145" class="cell">6</text>
+  <rect x="316" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="348" y="145" class="cell">8</text>
+  <rect x="380" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="412" y="145" class="cell">10</text>
+  <rect x="444" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="476" y="145" class="cell">12</text>
+  <rect x="508" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="540" y="145" class="cell">14</text>
+  <rect x="572" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="604" y="145" class="cell">16</text>
+  <rect x="636" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="145" class="cell">18</text>
+  <rect x="700" y="125" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="732" y="145" class="cell">20</text>
+
+  <!-- Row 3 -->
+  <rect x="60" y="154" width="64" height="29" fill="#2f6f9f"/><text x="92" y="174" class="hd">3</text>
+  <rect x="124" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="156" y="174" class="cell">3</text>
+  <rect x="188" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="220" y="174" class="cell">6</text>
+  <rect x="252" y="154" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="284" y="174" class="diag">9</text>
+  <rect x="316" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="348" y="174" class="cell">12</text>
+  <rect x="380" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="412" y="174" class="cell">15</text>
+  <rect x="444" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="476" y="174" class="cell">18</text>
+  <rect x="508" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="540" y="174" class="cell">21</text>
+  <rect x="572" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="604" y="174" class="cell">24</text>
+  <rect x="636" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="174" class="cell">27</text>
+  <rect x="700" y="154" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="732" y="174" class="cell">30</text>
+
+  <!-- Row 4 -->
+  <rect x="60" y="183" width="64" height="29" fill="#2f6f9f"/><text x="92" y="203" class="hd">4</text>
+  <rect x="124" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="156" y="203" class="cell">4</text>
+  <rect x="188" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="220" y="203" class="cell">8</text>
+  <rect x="252" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="284" y="203" class="cell">12</text>
+  <rect x="316" y="183" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="348" y="203" class="diag">16</text>
+  <rect x="380" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="412" y="203" class="cell">20</text>
+  <rect x="444" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="476" y="203" class="cell">24</text>
+  <rect x="508" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="540" y="203" class="cell">28</text>
+  <rect x="572" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="604" y="203" class="cell">32</text>
+  <rect x="636" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="203" class="cell">36</text>
+  <rect x="700" y="183" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="732" y="203" class="cell">40</text>
+
+  <!-- Row 5 -->
+  <rect x="60" y="212" width="64" height="29" fill="#2f6f9f"/><text x="92" y="232" class="hd">5</text>
+  <rect x="124" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="156" y="232" class="cell">5</text>
+  <rect x="188" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="220" y="232" class="cell">10</text>
+  <rect x="252" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="284" y="232" class="cell">15</text>
+  <rect x="316" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="348" y="232" class="cell">20</text>
+  <rect x="380" y="212" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="412" y="232" class="diag">25</text>
+  <rect x="444" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="476" y="232" class="cell">30</text>
+  <rect x="508" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="540" y="232" class="cell">35</text>
+  <rect x="572" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="604" y="232" class="cell">40</text>
+  <rect x="636" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="232" class="cell">45</text>
+  <rect x="700" y="212" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="732" y="232" class="cell">50</text>
+
+  <!-- Row 6 -->
+  <rect x="60" y="241" width="64" height="29" fill="#2f6f9f"/><text x="92" y="261" class="hd">6</text>
+  <rect x="124" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="156" y="261" class="cell">6</text>
+  <rect x="188" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="220" y="261" class="cell">12</text>
+  <rect x="252" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="284" y="261" class="cell">18</text>
+  <rect x="316" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="348" y="261" class="cell">24</text>
+  <rect x="380" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="412" y="261" class="cell">30</text>
+  <rect x="444" y="241" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="476" y="261" class="diag">36</text>
+  <rect x="508" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="540" y="261" class="cell">42</text>
+  <rect x="572" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="604" y="261" class="cell">48</text>
+  <rect x="636" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="261" class="cell">54</text>
+  <rect x="700" y="241" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="732" y="261" class="cell">60</text>
+
+  <!-- Row 7 -->
+  <rect x="60" y="270" width="64" height="29" fill="#2f6f9f"/><text x="92" y="290" class="hd">7</text>
+  <rect x="124" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="156" y="290" class="cell">7</text>
+  <rect x="188" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="220" y="290" class="cell">14</text>
+  <rect x="252" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="284" y="290" class="cell">21</text>
+  <rect x="316" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="348" y="290" class="cell">28</text>
+  <rect x="380" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="412" y="290" class="cell">35</text>
+  <rect x="444" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="476" y="290" class="cell">42</text>
+  <rect x="508" y="270" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="540" y="290" class="diag">49</text>
+  <rect x="572" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="604" y="290" class="cell">56</text>
+  <rect x="636" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="290" class="cell">63</text>
+  <rect x="700" y="270" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="732" y="290" class="cell">70</text>
+
+  <!-- Row 8 -->
+  <rect x="60" y="299" width="64" height="29" fill="#2f6f9f"/><text x="92" y="319" class="hd">8</text>
+  <rect x="124" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="156" y="319" class="cell">8</text>
+  <rect x="188" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="220" y="319" class="cell">16</text>
+  <rect x="252" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="284" y="319" class="cell">24</text>
+  <rect x="316" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="348" y="319" class="cell">32</text>
+  <rect x="380" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="412" y="319" class="cell">40</text>
+  <rect x="444" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="476" y="319" class="cell">48</text>
+  <rect x="508" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="540" y="319" class="cell">56</text>
+  <rect x="572" y="299" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="604" y="319" class="diag">64</text>
+  <rect x="636" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="319" class="cell">72</text>
+  <rect x="700" y="299" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="732" y="319" class="cell">80</text>
+
+  <!-- Row 9 -->
+  <rect x="60" y="328" width="64" height="29" fill="#2f6f9f"/><text x="92" y="348" class="hd">9</text>
+  <rect x="124" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="156" y="348" class="cell">9</text>
+  <rect x="188" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="220" y="348" class="cell">18</text>
+  <rect x="252" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="284" y="348" class="cell">27</text>
+  <rect x="316" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="348" y="348" class="cell">36</text>
+  <rect x="380" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="412" y="348" class="cell">45</text>
+  <rect x="444" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="476" y="348" class="cell">54</text>
+  <rect x="508" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="540" y="348" class="cell">63</text>
+  <rect x="572" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="604" y="348" class="cell">72</text>
+  <rect x="636" y="328" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="668" y="348" class="diag">81</text>
+  <rect x="700" y="328" width="64" height="29" fill="#ffffff" stroke="#e2e8f0"/><text x="732" y="348" class="cell">90</text>
+
+  <!-- Row 10 -->
+  <rect x="60" y="357" width="64" height="29" fill="#2f6f9f"/><text x="92" y="377" class="hd">10</text>
+  <rect x="124" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="156" y="377" class="cell">10</text>
+  <rect x="188" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="220" y="377" class="cell">20</text>
+  <rect x="252" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="284" y="377" class="cell">30</text>
+  <rect x="316" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="348" y="377" class="cell">40</text>
+  <rect x="380" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="412" y="377" class="cell">50</text>
+  <rect x="444" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="476" y="377" class="cell">60</text>
+  <rect x="508" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="540" y="377" class="cell">70</text>
+  <rect x="572" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="604" y="377" class="cell">80</text>
+  <rect x="636" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="377" class="cell">90</text>
+  <rect x="700" y="357" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="732" y="377" class="diag">100</text>
+
+  <text x="410" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">Consejo: multiplicar por 0 siempre da 0 (7 × 0 = 0), y por 1 deja el mismo número (7 × 1 = 7).</text>
+</svg>
