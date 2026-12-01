@@ -12,7 +12,7 @@
 
   <rect width="820" height="430" rx="18" fill="#f4fbf9"/>
   <text x="410" y="34" text-anchor="middle" class="title">Materials (Los 6 materiales del tema)</text>
-  <text x="410" y="54" text-anchor="middle" class="sub">Fíjate en el orden en inglés: primero el MATERIAL y después el OBJETO</text>
+  <text x="410" y="54" text-anchor="middle" class="sub">Materiales y objetos cotidianos</text>
 
   <!-- 3x2 grid: card 246x132, x = 21, 287, 553; y = 72, 218 -->
 
@@ -86,12 +86,9 @@
     <text x="123" y="120" class="es">vidrio / cristal</text>
   </g>
 
-  <!-- Bottom rule banner -->
-  <rect x="21" y="366" width="778" height="48" rx="12" fill="#1b2a4a"/>
-  <text x="410" y="388" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">
-    Regla en inglés: primero el <tspan fill="#7ee0e6">MATERIAL</tspan> y después el <tspan fill="#ffd54f">OBJETO</tspan>
-  </text>
-  <text x="410" y="406" text-anchor="middle" font-size="12.5" font-weight="500" fill="#cbd5e1">
-    Ejemplos: a wooden shelf (estantería de madera) · a glass bowl (bol de cristal) · a plastic cup (taza de plástico)
+  <!-- Bottom examples banner -->
+  <rect x="21" y="366" width="778" height="44" rx="12" fill="#1b2a4a"/>
+  <text x="410" y="393" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">
+    a plastic cup  ·  a paper box  ·  a wooden shelf  ·  a metal box  ·  a rubber ball  ·  a glass bowl
   </text>
 </svg>

@@ -59,9 +59,9 @@ input:focus-visible {
 .top-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   height: 56px;
-  gap: 12px;
+  gap: 2px;
 }
 
 .brand {
@@ -89,41 +89,55 @@ input:focus-visible {
 .brand:hover { background: var(--bg); }
 .brand:active { transform: scale(0.95); }
 
-.back-btn {
+/* Ruta inline estilo Notion / GitHub junto al logo fijo a la izquierda */
+.top-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.top-crumbs::-webkit-scrollbar { display: none; }
+
+.top-sep {
+  color: #cbd5e1;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 0 2px;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.top-crumb {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
   text-decoration: none;
   font-size: 14.5px;
   font-weight: 600;
-  color: var(--navy);
-  background: var(--bg);
-  border: 1px solid var(--border);
-  padding: 6px 13px 6px 9px;
-  border-radius: 999px;
-  min-height: 38px;
-  max-width: 72%;
-  overflow: hidden;
-  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.12s;
+  color: var(--muted);
+  padding: 6px 8px;
+  min-height: 36px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s;
 }
 
-.back-btn:hover {
-  background: #fff;
-  border-color: var(--teal);
+.top-crumb:hover {
+  background: var(--bg);
   color: var(--teal);
 }
 
-.back-label {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.back-btn:active { transform: scale(0.97); }
-.back-arrow {
+.top-crumb-current {
   display: inline-flex;
   align-items: center;
-  color: var(--teal);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 6px 8px;
   flex-shrink: 0;
 }
 
@@ -140,52 +154,6 @@ input:focus-visible {
   width: 0%;
   background: linear-gradient(90deg, var(--teal), var(--navy));
   transition: width 0.08s linear;
-}
-
-/* Migas de pan (wayfinding: dónde estoy + volver en 1 toque) */
-.breadcrumbs {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 5px;
-  padding: 14px 0 4px;
-  font-size: 13.5px;
-  color: var(--muted);
-}
-
-.crumb-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  text-decoration: none;
-  color: var(--muted);
-  font-weight: 600;
-  padding: 3px 6px;
-  margin: -3px -2px;
-  border-radius: 6px;
-  transition: background 0.15s, color 0.15s;
-}
-
-.crumb-link:hover {
-  background: rgba(43, 143, 150, 0.1);
-  color: var(--teal);
-}
-
-.crumb-home {
-  display: inline-flex;
-  align-items: center;
-  color: var(--teal);
-}
-
-.crumb-sep {
-  color: #a0aec0;
-  font-weight: 700;
-  user-select: none;
-}
-
-.crumb-current {
-  color: var(--navy);
-  font-weight: 700;
 }
 
 /* Portada compacta */
@@ -522,50 +490,80 @@ input:focus-visible {
   color: var(--navy);
 }
 
-/* Índice rápido fijo (sticky) con indicador de sección activa */
+/* Índice rápido fijo (sticky) con indicador deslizante suave */
 .toc-bar {
   position: sticky;
   top: 59px;
   z-index: 15;
   display: flex;
-  gap: 8px;
+  align-items: center;
+  gap: 6px;
   overflow-x: auto;
-  padding: 10px 2px;
-  margin: -4px -2px 14px;
+  padding: 10px 4px;
+  margin: -4px -4px 14px;
   background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid #edf1f6;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
 }
 .toc-bar::-webkit-scrollbar { display: none; }
 
+.toc-track {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #f1f5f9;
+}
+
+.toc-indicator {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  height: calc(100% - 6px);
+  border-radius: 999px;
+  background: var(--navy);
+  box-shadow: 0 2px 8px rgba(27, 42, 74, 0.16);
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, width;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+              width 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.25s ease;
+}
+
 .toc-pill {
+  position: relative;
+  z-index: 1;
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
   text-decoration: none;
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--navy);
-  background: var(--bg);
-  border: 1px solid var(--border);
+  color: var(--muted);
+  background: transparent;
+  border: 0;
   padding: 6px 13px;
-  min-height: 36px;
+  min-height: 34px;
   border-radius: 999px;
   white-space: nowrap;
-  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  transition: color 0.28s ease;
 }
 
 .toc-pill:hover {
-  border-color: var(--teal);
-  color: var(--teal);
+  color: var(--navy);
 }
 
 .toc-pill.active {
-  background: var(--navy);
-  border-color: var(--navy);
+  color: #fff;
+}
+
+.toc-pill.active:hover {
   color: #fff;
 }
 

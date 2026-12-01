@@ -160,5 +160,5 @@
   <rect x="636" y="357" width="64" height="29" fill="#f8fafc" stroke="#e2e8f0"/><text x="668" y="377" class="cell">90</text>
   <rect x="700" y="357" width="64" height="29" fill="#fef3c7" stroke="#e2e8f0"/><text x="732" y="377" class="diag">100</text>
 
-  <text x="410" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">Consejo: multiplicar por 0 siempre da 0 (7 × 0 = 0), y por 1 deja el mismo número (7 × 1 = 7).</text>
+  <text x="410" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">Propiedades básicas: cualquier número × 0 = 0  ·  cualquier número × 1 = el mismo número</text>
 </svg>
